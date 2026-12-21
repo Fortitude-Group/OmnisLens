@@ -12,11 +12,9 @@ cargo-dist-version = "0.34.0"
 ci = "github"
 hosting = ["github"]
 
-# Shell and PowerShell one-liners, a Homebrew formula (needs the tap repo and a
-# HOMEBREW_TAP_TOKEN secret before the first tag) and a Windows MSI.
-installers = ["shell", "powershell", "homebrew", "msi"]
-tap = "Fortitude-Group/homebrew-tap"
-publish-jobs = ["homebrew"]
+# Shell and PowerShell one-liners and a Windows MSI. Homebrew waits for a tap repo and a
+# HOMEBREW_TAP_TOKEN secret: add "homebrew" here with tap and publish-jobs when they exist.
+installers = ["shell", "powershell", "msi"]
 
 # plan.md: Windows x64, macOS 13+ on Apple silicon, Linux x86_64 and arm64 (glibc).
 targets = [

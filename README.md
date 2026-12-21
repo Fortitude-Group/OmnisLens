@@ -31,8 +31,7 @@ Windows (PowerShell):
 powershell -ExecutionPolicy Bypass -c "irm https://github.com/Fortitude-Group/OmnisLens/releases/latest/download/omnis-lens-installer.ps1 | iex"
 ```
 
-Homebrew: `brew install Fortitude-Group/tap/omnis-lens`. There's also an MSI on the
-[releases page](https://github.com/Fortitude-Group/OmnisLens/releases).
+There's also an MSI on the [releases page](https://github.com/Fortitude-Group/OmnisLens/releases).
 
 That gives you one command, `oil`.
 

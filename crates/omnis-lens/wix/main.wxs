@@ -69,7 +69,7 @@
 
         <Package Id='*'
             Keywords='Installer'
-            Description='OmnisLens (Omnis Inference Lens): the fastest LLM engine you can see inside. Runs GGUF models on any GPU and shows the model&#39;s internals live.'
+            Description='OmnisLens (Omnis Inference Lens): runs GGUF models on any GPU and shows you the model&#39;s internals live.'
             Manufacturer='Fortitude Omnis Group Ltd'
             InstallerVersion='450'
             Languages='1033'
