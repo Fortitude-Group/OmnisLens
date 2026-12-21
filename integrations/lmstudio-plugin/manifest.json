@@ -1,0 +1,7 @@
+{
+  "type": "plugin",
+  "runner": "node",
+  "owner": "fortitude-omnis",
+  "name": "omnis-lens",
+  "revision": 1
+}

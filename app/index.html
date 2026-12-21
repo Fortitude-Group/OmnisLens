@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>AttentionSpan</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@400;500;600;700&display=swap"
+    />
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <main class="shell">
+      <div class="brand">
+        <img src="/fortitude-logo.png" alt="Fortitude Omnis" />
+        <div class="wm">
+          <div class="name">Attention<b>Span</b></div>
+          <div class="by">
+            <a href="https://fortitude-omnis.group" target="_blank" rel="noopener"
+              >by Fortitude Omnis Group</a
+            >
+          </div>
+        </div>
+      </div>
+
+      <header class="masthead">
+        <div class="title">
+          <h1>The inner loop is back<span class="cursor">_</span></h1>
+          <p class="sub">
+            A language model running entirely in your browser on hand-written WGSL
+            kernels: the OmnisLens engine, Rust compiled to WebAssembly, reading a GGUF
+            straight off disk or the network. No ML framework.
+          </p>
+          <a class="deeplink" href="https://github.com/Fortitude-Group/OmnisLens" target="_blank" rel="noopener">See the attention live in 3D, in OmnisLens →</a>
+        </div>
+        <div id="caps" class="caps" aria-live="polite">Detecting WebGPU…</div>
+      </header>
+
+      <section id="loading" class="loading" hidden>
+        <div class="bar"><div id="loadfill" class="fill"></div></div>
+        <div id="loadlabel" class="loadlabel">Loading the model…</div>
+        <label id="pickrow" class="loadlabel" hidden>
+          GGUF file (Qwen2.5 or Qwen3.5, Q8_0 or F16):
+          <input type="file" id="pickfile" accept=".gguf" />
+        </label>
+      </section>
+
+      <section id="nowebgpu" class="notice" hidden>
+        <h2>WebGPU isn't available here</h2>
+        <p>
+          This demo runs the model on your GPU via WebGPU. Your browser or driver
+          doesn't expose it. Try a recent Chrome/Edge on a desktop, or update your
+          graphics driver. A recorded run will live here.
+        </p>
+      </section>
+
+      <section id="app" class="app" hidden>
+        <div class="prompts" id="chips"></div>
+        <div class="sysblock">
+          <label class="syscheck syshead">
+            <input type="checkbox" id="usesys" checked />
+            <span class="syslabel">System prompt</span>
+          </label>
+          <textarea id="system" class="system" rows="2" spellcheck="false"></textarea>
+        </div>
+
+        <div class="composer">
+          <textarea
+            id="prompt"
+            rows="2"
+            placeholder="Ask it something…"
+            spellcheck="false"
+          ></textarea>
+          <div class="btncol">
+            <button id="go" class="go">Generate</button>
+            <button id="clear" class="go ghost">Clear</button>
+          </div>
+        </div>
+
+        <div class="readout">
+          <div class="stat">
+            <span id="tps" class="statnum">—</span><span class="statlab">tokens/sec</span>
+          </div>
+          <div class="stat">
+            <span id="ttft" class="statnum">—</span><span class="statlab">ms to first token</span>
+          </div>
+          <div class="stat">
+            <span id="count" class="statnum">0</span><span class="statlab">tokens</span>
+          </div>
+        </div>
+
+        <output id="stream" class="stream" aria-live="polite"></output>
+
+        <section id="race" class="race">
+          <div class="race-top">
+            <button id="raceBtn" class="go">Race transformers.js</button>
+            <button id="raceLongBtn" class="go ghost">Race a long answer</button>
+            <span id="raceStatus" class="race-status"></span>
+          </div>
+          <div id="raceResults" class="race-results" hidden>
+            <div class="lane lane-ours">
+              <div class="lane-name">Hand-written WGSL</div>
+              <div class="lane-tps"><span id="oursTps">—</span><span class="lane-unit">tok/s</span></div>
+              <div class="lane-ttft">TTFT <span id="oursTtft">—</span> ms</div>
+            </div>
+            <div class="lane lane-tj">
+              <div class="lane-name">transformers.js · ONNX Runtime</div>
+              <div class="lane-tps"><span id="tjTps">—</span><span class="lane-unit">tok/s</span></div>
+              <div class="lane-ttft">TTFT <span id="tjTtft">—</span> ms</div>
+            </div>
+          </div>
+          <div id="raceVerdict" class="race-verdict" hidden></div>
+          <output id="tjStream" class="stream tjstream" aria-live="polite" hidden></output>
+        </section>
+      </section>
+    </main>
+    <script type="module" src="./main.ts"></script>
+  </body>
+</html>

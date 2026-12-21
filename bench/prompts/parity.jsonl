@@ -1,0 +1,20 @@
+{"id":"p01","category":"chat-like","text":"Explain in two sentences why the sky is blue."}
+{"id":"p02","category":"factual","text":"The capital of France is"}
+{"id":"p03","category":"code","text":"def fibonacci(n):"}
+{"id":"p04","category":"code","text":"fn main() {\n    let v: Vec<u32> = (1..=10).collect();\n    let total: u32 ="}
+{"id":"p05","category":"code","text":"SELECT customer_id, SUM(amount) AS total FROM orders WHERE created_at >= '2026-01-01' GROUP BY"}
+{"id":"p06","category":"code","text":"<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n  <meta charset=\"utf-8\">\n  <title>"}
+{"id":"p07","category":"maths","text":"What is 17 multiplied by 23? Work it out step by step."}
+{"id":"p08","category":"maths","text":"Solve for x: 3x + 7 = 22. First subtract 7 from both sides, then"}
+{"id":"p09","category":"maths","text":"1, 2, 3, 4,"}
+{"id":"p10","category":"maths","text":"The derivative of sin(x) * x^2 with respect to x is"}
+{"id":"p11","category":"multilingual","text":"La capitale de l'Italie est Rome, et la ville est célèbre pour"}
+{"id":"p12","category":"multilingual","text":"Die Hauptstadt von Deutschland ist Berlin. Berlin ist bekannt für"}
+{"id":"p13","category":"multilingual","text":"東京は日本の首都であり、"}
+{"id":"p14","category":"multilingual","text":"Москва является столицей России, и этот город"}
+{"id":"p15","category":"multilingual","text":"مدينة القاهرة هي عاصمة مصر وهي"}
+{"id":"p16","category":"long","text":"The committee met on Tuesday to review the proposal for the new harbour crossing. Several members raised concerns about the cost of the tunnel option, which had risen by almost forty per cent since the first estimate, while others argued that a bridge would spoil the view from the old town and harm the nesting grounds of the terns on the eastern shore. After three hours of discussion the chair summarised the position as follows:"}
+{"id":"p17","category":"story","text":"Once upon a time, in a village at the edge of a great forest, there lived a clockmaker who"}
+{"id":"p18","category":"instruction","text":"List three differences between a process and a thread."}
+{"id":"p19","category":"list","text":"Monday, Tuesday, Wednesday,"}
+{"id":"p20","category":"long","text":"Q: A train leaves Leeds at 09:15 travelling at 80 miles per hour towards London, 190 miles away. A second train leaves London at 09:45 travelling at 100 miles per hour towards Leeds on a parallel track. At what time do they pass each other, and how far from Leeds are they at that moment?\nA: Let us work this out carefully."}

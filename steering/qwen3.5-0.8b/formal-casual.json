@@ -1,0 +1,22 @@
+{
+  "schema": "omnis-lens/steering@1.0.0",
+  "id": "formal-casual",
+  "name": "Formal ↔ casual",
+  "description": "Positive pushes replies towards formal; negative towards casual.",
+  "layer": 9,
+  "range": [
+    -8.0,
+    8.0
+  ],
+  "recommended": 4.0,
+  "model": {
+    "arch": "qwen35",
+    "hidden": 1024,
+    "n_layers": 24,
+    "fingerprint": "sha256:ad721d75d75891099b61510350478de87316603a887c5c4debea2832273b918e"
+  },
+  "method": "CAA mean difference over token-averaged residuals",
+  "pairs_file": "pairs/formal-casual.jsonl",
+  "pairs": 220,
+  "created_by": "oil steer compute 0.1.0"
+}

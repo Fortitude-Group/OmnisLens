@@ -1,0 +1,7 @@
+dist/
+node_modules/
+public/
+*.wgsl
+package-lock.json
+target/
+crates/**/assets/

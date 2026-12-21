@@ -1,0 +1,7 @@
+load_backend: loaded Vulkan backend (log noise before the JSON is ignored)
+[
+  {"build_commit":"0c93da0d7","build_number":13435,"model_size":800881920,"n_prompt":512,"n_gen":0,"n_depth":512,"avg_ts":500.0,"stddev_ts":0.0,"samples_ts":[500.0]},
+  {"build_commit":"0c93da0d7","build_number":13435,"model_size":800881920,"n_prompt":0,"n_gen":128,"n_depth":512,"avg_ts":80.0,"stddev_ts":0.0,"samples_ts":[80.0]},
+  {"build_commit":"0c93da0d7","build_number":13435,"model_size":800881920,"n_prompt":512,"n_gen":0,"n_depth":0,"avg_ts":900.0,"stddev_ts":0.0,"samples_ts":[900.0]},
+  {"build_commit":"0c93da0d7","build_number":13435,"model_size":800881920,"n_prompt":0,"n_gen":128,"n_depth":0,"avg_ts":100.0,"stddev_ts":0.0,"samples_ts":[100.0]}
+]

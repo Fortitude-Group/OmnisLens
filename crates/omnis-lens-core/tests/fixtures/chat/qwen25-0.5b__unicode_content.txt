@@ -1,0 +1,6 @@
+<|im_start|>system
+You are Qwen, created by Alibaba Cloud. You are a helpful assistant.<|im_end|>
+<|im_start|>user
+  Héllo 😀 中文 "quotes" <tags> & \ backslash
+<|im_end|>
+<|im_start|>assistant

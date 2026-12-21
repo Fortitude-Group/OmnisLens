@@ -1,0 +1,220 @@
+{"id": "concise-wordy-001", "positive": "The meeting starts at ten.", "negative": "I just wanted to let you know that, as far as I am aware, the meeting is going to be starting at around ten o'clock.", "topic": "work"}
+{"id": "concise-wordy-002", "positive": "Send me the report by Friday.", "negative": "If it is not too much trouble, I would really appreciate it if you could possibly send the report over to me by about Friday.", "topic": "work"}
+{"id": "concise-wordy-003", "positive": "I missed the deadline.", "negative": "To be perfectly honest with you, it seems that I may unfortunately have ended up missing the deadline in the end.", "topic": "work"}
+{"id": "concise-wordy-004", "positive": "The project is on track.", "negative": "When all is said and done, I would say that, generally speaking, the project is more or less on track at this point in time.", "topic": "work"}
+{"id": "concise-wordy-005", "positive": "Please sign the form.", "negative": "It would be very helpful if you could find a moment, whenever it suits you, to put your signature on the form.", "topic": "work"}
+{"id": "concise-wordy-006", "positive": "We need two more people.", "negative": "In my honest opinion, I think it is probably fair to say that we are in need of something like two more people.", "topic": "work"}
+{"id": "concise-wordy-007", "positive": "The manager approved the budget.", "negative": "As it turns out, I believe the manager did in fact go ahead and give the budget her approval.", "topic": "work"}
+{"id": "concise-wordy-008", "positive": "I will email the client today.", "negative": "What I am planning to do, if nothing gets in the way, is to send an email to the client at some point today.", "topic": "work"}
+{"id": "concise-wordy-009", "positive": "Our sales rose by ten percent.", "negative": "It is worth noting that, in terms of our sales figures, there was what appears to have been a rise of roughly ten percent.", "topic": "work"}
+{"id": "concise-wordy-010", "positive": "The printer is broken.", "negative": "I am sorry to say that it would seem the printer is, at the moment, in a state where it is not working properly and is broken.", "topic": "work"}
+{"id": "concise-wordy-011", "positive": "The train leaves at noon.", "negative": "I believe, though I could be mistaken, that the train is due to leave at around noon or thereabouts.", "topic": "travel"}
+{"id": "concise-wordy-012", "positive": "Book a room for two nights.", "negative": "I was wondering if it might be at all possible for you to book a room for us for a period of two nights.", "topic": "travel"}
+{"id": "concise-wordy-013", "positive": "We landed late.", "negative": "As a matter of fact, it turned out that our plane ended up landing rather later than it was supposed to.", "topic": "travel"}
+{"id": "concise-wordy-014", "positive": "Bring your passport.", "negative": "It is really quite important that you remember to make sure you bring your passport along with you.", "topic": "travel"}
+{"id": "concise-wordy-015", "positive": "The hotel is near the station.", "negative": "As far as I can tell, the hotel happens to be located in a spot that is fairly close to the station.", "topic": "travel"}
+{"id": "concise-wordy-016", "positive": "I lost my ticket.", "negative": "Unfortunately, I seem to have somehow managed to lose my ticket at some point along the way.", "topic": "travel"}
+{"id": "concise-wordy-017", "positive": "The museum is closed on Mondays.", "negative": "You should probably be aware that the museum, as a general rule, tends to be closed on Mondays.", "topic": "travel"}
+{"id": "concise-wordy-018", "positive": "Turn left at the lights.", "negative": "When you get to the traffic lights, what you will want to do is to make a turn towards the left.", "topic": "travel"}
+{"id": "concise-wordy-019", "positive": "The beach was crowded.", "negative": "To tell you the truth, the beach turned out to be really quite crowded with a great many people.", "topic": "travel"}
+{"id": "concise-wordy-020", "positive": "We caught the early bus.", "negative": "What happened was that we managed to catch the bus that went early in the morning.", "topic": "travel"}
+{"id": "concise-wordy-021", "positive": "Boil the eggs for eight minutes.", "negative": "What you will want to do is to place the eggs in boiling water and leave them there for a period of roughly eight minutes.", "topic": "cooking"}
+{"id": "concise-wordy-022", "positive": "Add a pinch of salt.", "negative": "You might like to consider adding, if you feel it is needed, just a small pinch of salt.", "topic": "cooking"}
+{"id": "concise-wordy-023", "positive": "The soup needs more pepper.", "negative": "In my own personal view, I would say that the soup could probably do with a little more pepper.", "topic": "cooking"}
+{"id": "concise-wordy-024", "positive": "Chop the onions finely.", "negative": "Take the onions and chop them up so that the pieces are very fine and small.", "topic": "cooking"}
+{"id": "concise-wordy-025", "positive": "I burnt the toast.", "negative": "Sadly, it appears that I somehow ended up burning the toast a little too much.", "topic": "cooking"}
+{"id": "concise-wordy-026", "positive": "The bread is ready.", "negative": "I am happy to say that the bread has now reached the point where it is ready.", "topic": "cooking"}
+{"id": "concise-wordy-027", "positive": "Stir the sauce often.", "negative": "It is a good idea to make sure that you stir the sauce on a fairly frequent and regular basis.", "topic": "cooking"}
+{"id": "concise-wordy-028", "positive": "We ran out of milk.", "negative": "It so happens that we seem to have run out of milk completely.", "topic": "cooking"}
+{"id": "concise-wordy-029", "positive": "Let the cake cool.", "negative": "You should allow the cake some time to cool down before you do anything else with it.", "topic": "cooking"}
+{"id": "concise-wordy-030", "positive": "Use a hot pan.", "negative": "For best results, you ought to make sure that the pan you use is one that has been heated until it is hot.", "topic": "cooking"}
+{"id": "concise-wordy-031", "positive": "Restart the router.", "negative": "One thing you could perhaps try, if you do not mind, is to turn the router off and then restart it again.", "topic": "tech-support"}
+{"id": "concise-wordy-032", "positive": "My laptop will not start.", "negative": "I am having a bit of a problem in that my laptop does not seem to want to start up.", "topic": "tech-support"}
+{"id": "concise-wordy-033", "positive": "Update the software.", "negative": "It would probably be a good idea at this point to go ahead and update the software to its latest version.", "topic": "tech-support"}
+{"id": "concise-wordy-034", "positive": "The screen is frozen.", "negative": "As of right now, the screen appears to have become frozen and is not responding to anything.", "topic": "tech-support"}
+{"id": "concise-wordy-035", "positive": "Clear your browser cache.", "negative": "I would suggest that it might help if you were to clear out the cache in your browser.", "topic": "tech-support"}
+{"id": "concise-wordy-036", "positive": "The link is broken.", "negative": "I noticed that the link, when I clicked on it, does not seem to work and appears to be broken.", "topic": "tech-support"}
+{"id": "concise-wordy-037", "positive": "Change your password.", "negative": "For security purposes, you may wish to think about changing your password to something new.", "topic": "tech-support"}
+{"id": "concise-wordy-038", "positive": "The app keeps crashing.", "negative": "The thing that keeps happening is that the app, every so often, crashes without any warning.", "topic": "tech-support"}
+{"id": "concise-wordy-039", "positive": "I forgot my username.", "negative": "The problem is that I have somehow managed to forget what my username is.", "topic": "tech-support"}
+{"id": "concise-wordy-040", "positive": "The file is too large.", "negative": "Unfortunately, the file you are trying to use is, I am afraid, a little too large in size.", "topic": "tech-support"}
+{"id": "concise-wordy-041", "positive": "Water freezes at zero degrees.", "negative": "It is a well known fact, which most people are generally aware of, that water will freeze at a temperature of zero degrees.", "topic": "science"}
+{"id": "concise-wordy-042", "positive": "The sample was contaminated.", "negative": "Upon examination, it was found that the sample had, in some way, become contaminated.", "topic": "science"}
+{"id": "concise-wordy-043", "positive": "Plants need light to grow.", "negative": "Generally speaking, plants are in need of light in order for them to be able to grow.", "topic": "science"}
+{"id": "concise-wordy-044", "positive": "The moon orbits the earth.", "negative": "As we all know, the moon is a body that goes around in an orbit of the earth.", "topic": "science"}
+{"id": "concise-wordy-045", "positive": "Heat the mixture slowly.", "negative": "The mixture should be heated, and it is best to do so in a slow and gradual way.", "topic": "science"}
+{"id": "concise-wordy-046", "positive": "The results were inconclusive.", "negative": "When we looked at the results, we found that they did not really allow us to draw any firm or definite conclusion.", "topic": "science"}
+{"id": "concise-wordy-047", "positive": "Light travels faster than sound.", "negative": "It is true to say that light is something that travels at a speed that is faster than that of sound.", "topic": "science"}
+{"id": "concise-wordy-048", "positive": "The cells divided twice.", "negative": "What we observed was that the cells, over the course of the experiment, went through division two times.", "topic": "science"}
+{"id": "concise-wordy-049", "positive": "Record the temperature hourly.", "negative": "It is important that you remember to write down the temperature, doing so once every hour on the hour.", "topic": "science"}
+{"id": "concise-wordy-050", "positive": "The magnet attracts iron.", "negative": "A magnet is a thing that has the property of attracting iron towards itself.", "topic": "science"}
+{"id": "concise-wordy-051", "positive": "We won the match.", "negative": "I am delighted to be able to tell you that, in the end, we managed to come out as the winners of the match.", "topic": "sport"}
+{"id": "concise-wordy-052", "positive": "The game starts at three.", "negative": "The game, as far as I know, is scheduled to get underway at around three o'clock in the afternoon.", "topic": "sport"}
+{"id": "concise-wordy-053", "positive": "She ran ten miles.", "negative": "She went out and ran a distance that came to about ten miles in total.", "topic": "sport"}
+{"id": "concise-wordy-054", "positive": "Practice is on Tuesdays.", "negative": "Practice sessions, as a general rule, tend to take place on Tuesdays.", "topic": "sport"}
+{"id": "concise-wordy-055", "positive": "He scored in the last minute.", "negative": "Right at the very end of the game, in the final minute, he managed to get the ball into the net and score.", "topic": "sport"}
+{"id": "concise-wordy-056", "positive": "Bring your own boots.", "negative": "You will need to remember that you are expected to bring along your own boots with you.", "topic": "sport"}
+{"id": "concise-wordy-057", "positive": "The pitch is waterlogged.", "negative": "The state of the pitch at the moment is that it has become waterlogged with a lot of water on it.", "topic": "sport"}
+{"id": "concise-wordy-058", "positive": "I pulled a muscle.", "negative": "In the course of playing, I seem to have gone and pulled a muscle in my leg.", "topic": "sport"}
+{"id": "concise-wordy-059", "positive": "Our team lost by two goals.", "negative": "Sadly, the final result was that our team ended up losing the game by a margin of two goals.", "topic": "sport"}
+{"id": "concise-wordy-060", "positive": "Join us for a swim.", "negative": "We would be so pleased if you could see your way to coming along and joining us for a swim.", "topic": "sport"}
+{"id": "concise-wordy-061", "positive": "I need a repeat prescription.", "negative": "I was hoping that you might be able to help me with getting a repeat prescription, if that is at all possible.", "topic": "health-admin"}
+{"id": "concise-wordy-062", "positive": "The appointment is at nine.", "negative": "Your appointment has, I believe, been scheduled for a time of around nine o'clock.", "topic": "health-admin"}
+{"id": "concise-wordy-063", "positive": "Take one tablet daily.", "negative": "You are advised to take a single tablet once during the course of each day.", "topic": "health-admin"}
+{"id": "concise-wordy-064", "positive": "The clinic opens at eight.", "negative": "The clinic, so far as I am aware, usually opens its doors at about eight.", "topic": "health-admin"}
+{"id": "concise-wordy-065", "positive": "I have a sore throat.", "negative": "I have been experiencing a sort of sore feeling in my throat for a little while now.", "topic": "health-admin"}
+{"id": "concise-wordy-066", "positive": "Please fill in this form.", "negative": "Would you mind taking a moment to complete the details that are asked for on this form?", "topic": "health-admin"}
+{"id": "concise-wordy-067", "positive": "The test results are normal.", "negative": "I am pleased to say that, from what I can see, the results of the tests appear to be within normal limits.", "topic": "health-admin"}
+{"id": "concise-wordy-068", "positive": "Cancel my appointment.", "negative": "I am afraid that I will need to ask you to please go ahead and cancel the appointment that I have booked.", "topic": "health-admin"}
+{"id": "concise-wordy-069", "positive": "I need a sick note.", "negative": "It would be useful for me to have a note from the doctor to say that I have been unwell.", "topic": "health-admin"}
+{"id": "concise-wordy-070", "positive": "Bring your insurance card.", "negative": "Please make sure that you do not forget to bring along your insurance card with you.", "topic": "health-admin"}
+{"id": "concise-wordy-071", "positive": "The rent is due on Friday.", "negative": "I should remind you that the rent, as things stand, falls due for payment on Friday.", "topic": "money"}
+{"id": "concise-wordy-072", "positive": "I paid the bill.", "negative": "I can confirm that I did go ahead and make a payment towards the bill.", "topic": "money"}
+{"id": "concise-wordy-073", "positive": "Prices rose last month.", "negative": "It would appear that, over the course of last month, prices went up somewhat.", "topic": "money"}
+{"id": "concise-wordy-074", "positive": "Save ten pounds a week.", "negative": "A good habit to get into might be to put away a sum of around ten pounds each and every week.", "topic": "money"}
+{"id": "concise-wordy-075", "positive": "My card was declined.", "negative": "When I tried to use my card, it appears that it was not accepted and was declined.", "topic": "money"}
+{"id": "concise-wordy-076", "positive": "The loan costs five percent.", "negative": "The loan, in terms of what it will cost you, carries an interest charge of about five percent.", "topic": "money"}
+{"id": "concise-wordy-077", "positive": "Check your balance online.", "negative": "You are able to look at your account balance if you go online and check it there.", "topic": "money"}
+{"id": "concise-wordy-078", "positive": "I need a receipt.", "negative": "It would be helpful if I could be given a receipt as proof of what I have paid.", "topic": "money"}
+{"id": "concise-wordy-079", "positive": "The fee is twenty pounds.", "negative": "The fee that you will be required to pay amounts to a sum of twenty pounds.", "topic": "money"}
+{"id": "concise-wordy-080", "positive": "Tax is due in January.", "negative": "You will need to keep in mind that tax payments are due to be made sometime in January.", "topic": "money"}
+{"id": "concise-wordy-081", "positive": "My daughter starts school in September.", "negative": "As it happens, my daughter is going to be starting at school sometime around September.", "topic": "family"}
+{"id": "concise-wordy-082", "positive": "Dad is cooking tonight.", "negative": "It looks as though Dad is going to be the one who is doing the cooking this evening.", "topic": "family"}
+{"id": "concise-wordy-083", "positive": "We visited Gran on Sunday.", "negative": "On Sunday we went along and paid a visit to my Gran.", "topic": "family"}
+{"id": "concise-wordy-084", "positive": "My son plays football.", "negative": "My son is someone who spends a fair amount of his time playing football.", "topic": "family"}
+{"id": "concise-wordy-085", "positive": "The baby slept all night.", "negative": "The baby, quite remarkably, managed to sleep for the whole of the night without waking.", "topic": "family"}
+{"id": "concise-wordy-086", "positive": "Call your mother.", "negative": "You really ought to think about picking up the phone and giving your mother a call.", "topic": "family"}
+{"id": "concise-wordy-087", "positive": "We are moving house in May.", "negative": "Our plan, subject to everything going well, is that we will be moving house at some point in May.", "topic": "family"}
+{"id": "concise-wordy-088", "positive": "My cousin is getting married.", "negative": "I have recently heard that my cousin is, in fact, going to be getting married.", "topic": "family"}
+{"id": "concise-wordy-089", "positive": "The twins are eight today.", "negative": "Today happens to be the day on which the twins turn eight years of age.", "topic": "family"}
+{"id": "concise-wordy-090", "positive": "Grandad lives nearby.", "negative": "My Grandad lives in a place that is not very far away from here at all.", "topic": "family"}
+{"id": "concise-wordy-091", "positive": "It rained all day.", "negative": "It was the sort of day where the rain just kept on coming down for the whole of the day.", "topic": "weather"}
+{"id": "concise-wordy-092", "positive": "Tomorrow will be sunny.", "negative": "The forecast, as far as I have been able to tell, suggests that tomorrow is likely to be rather sunny.", "topic": "weather"}
+{"id": "concise-wordy-093", "positive": "It is freezing outside.", "negative": "I would say that it is extremely cold out there and it is more or less freezing.", "topic": "weather"}
+{"id": "concise-wordy-094", "positive": "The wind is strong.", "negative": "The wind at the moment is blowing quite strongly and is really rather strong.", "topic": "weather"}
+{"id": "concise-wordy-095", "positive": "Fog covered the hills.", "negative": "A thick covering of fog, early on, came down and covered over the hills.", "topic": "weather"}
+{"id": "concise-wordy-096", "positive": "Bring a coat.", "negative": "You might want to think about perhaps bringing a coat along with you, just in case.", "topic": "weather"}
+{"id": "concise-wordy-097", "positive": "Snow is forecast.", "negative": "It has been said in the forecast that there may possibly be some snow on the way.", "topic": "weather"}
+{"id": "concise-wordy-098", "positive": "The storm passed quickly.", "negative": "The storm, which did not last long and went past quite quickly.", "topic": "weather"}
+{"id": "concise-wordy-099", "positive": "It is hot today.", "negative": "I have to say that the temperature today is really quite hot, in all honesty.", "topic": "weather"}
+{"id": "concise-wordy-100", "positive": "The river flooded.", "negative": "The river rose up beyond its banks and ended up flooding.", "topic": "weather"}
+{"id": "concise-wordy-101", "positive": "The castle was built in 1150.", "negative": "It is thought that the castle was, as far as we can tell, built at some point in about the year 1150.", "topic": "history"}
+{"id": "concise-wordy-102", "positive": "The war ended in 1945.", "negative": "The war, which had gone on for a very long time, came to an end in the year 1945.", "topic": "history"}
+{"id": "concise-wordy-103", "positive": "Rome was founded by Romulus.", "negative": "According to the old legend, the city of Rome was said to have been founded by Romulus.", "topic": "history"}
+{"id": "concise-wordy-104", "positive": "The bridge opened in 1890.", "negative": "The bridge, after being built, was formally opened to the public in the year 1890.", "topic": "history"}
+{"id": "concise-wordy-105", "positive": "The king died young.", "negative": "Sadly, the king passed away at an age that was really rather young.", "topic": "history"}
+{"id": "concise-wordy-106", "positive": "Trade grew along the coast.", "negative": "Over a period of time, trade was seen to grow and expand in the area along the coast.", "topic": "history"}
+{"id": "concise-wordy-107", "positive": "The abbey was dissolved.", "negative": "At a certain point in time, the abbey was brought to an end and dissolved.", "topic": "history"}
+{"id": "concise-wordy-108", "positive": "The town flooded in 1953.", "negative": "In the year 1953, as it happens, the town found itself affected by a flood.", "topic": "history"}
+{"id": "concise-wordy-109", "positive": "The treaty ended the conflict.", "negative": "The treaty that was signed had the effect of bringing the conflict to an end.", "topic": "history"}
+{"id": "concise-wordy-110", "positive": "The mill closed in 1962.", "negative": "After many years of operating, the mill finally closed its doors in the year 1962.", "topic": "history"}
+{"id": "concise-wordy-111", "positive": "I paint on Sundays.", "negative": "I tend to find that I generally do my painting on Sundays, more often than not.", "topic": "hobbies"}
+{"id": "concise-wordy-112", "positive": "Join our chess club.", "negative": "We would very much like to extend an invitation to you to come along and join our chess club.", "topic": "hobbies"}
+{"id": "concise-wordy-113", "positive": "I collect old coins.", "negative": "One of the things that I like to do is to collect coins that are old.", "topic": "hobbies"}
+{"id": "concise-wordy-114", "positive": "The knitting group meets weekly.", "negative": "The knitting group, so far as I know, gets together on a weekly basis.", "topic": "hobbies"}
+{"id": "concise-wordy-115", "positive": "He plays the guitar.", "negative": "He is someone who plays the guitar and does so quite regularly.", "topic": "hobbies"}
+{"id": "concise-wordy-116", "positive": "She bakes bread at weekends.", "negative": "At weekends, she usually likes to spend some time baking bread.", "topic": "hobbies"}
+{"id": "concise-wordy-117", "positive": "I fish at the lake.", "negative": "When I get the chance, I go along to the lake in order to do some fishing.", "topic": "hobbies"}
+{"id": "concise-wordy-118", "positive": "We built a model ship.", "negative": "Together we set about the task of building a model of a ship.", "topic": "hobbies"}
+{"id": "concise-wordy-119", "positive": "Bring your own paints.", "negative": "It is a good idea if you could make sure to bring your own set of paints with you.", "topic": "hobbies"}
+{"id": "concise-wordy-120", "positive": "The class is full.", "negative": "I am sorry to have to tell you that the class has reached the point where it is full.", "topic": "hobbies"}
+{"id": "concise-wordy-121", "positive": "Your order has shipped.", "negative": "We are pleased to be able to let you know that your order has now been shipped.", "topic": "customer-service"}
+{"id": "concise-wordy-122", "positive": "I want a refund.", "negative": "I would like to request, if at all possible, that I be given a refund.", "topic": "customer-service"}
+{"id": "concise-wordy-123", "positive": "The item arrived damaged.", "negative": "When the item arrived, I noticed that it had somehow been damaged on the way.", "topic": "customer-service"}
+{"id": "concise-wordy-124", "positive": "Please call us back.", "negative": "It would be much appreciated if you could see your way to giving us a call back.", "topic": "customer-service"}
+{"id": "concise-wordy-125", "positive": "Your account is active.", "negative": "We can confirm to you that your account is currently in an active state.", "topic": "customer-service"}
+{"id": "concise-wordy-126", "positive": "Reply with your order number.", "negative": "In your reply, would you be kind enough to include the number of your order?", "topic": "customer-service"}
+{"id": "concise-wordy-127", "positive": "The delivery is delayed.", "negative": "I am afraid that the delivery has, for reasons beyond our control, been delayed.", "topic": "customer-service"}
+{"id": "concise-wordy-128", "positive": "We are open until six.", "negative": "Our shop is, as a rule, open for business until around six in the evening.", "topic": "customer-service"}
+{"id": "concise-wordy-129", "positive": "I cannot find my parcel.", "negative": "I have looked and looked, and I seem to be unable to find my parcel anywhere.", "topic": "customer-service"}
+{"id": "concise-wordy-130", "positive": "Thank you for waiting.", "negative": "We would like to take this opportunity to thank you for your patience in waiting.", "topic": "customer-service"}
+{"id": "concise-wordy-131", "positive": "Homework is due Monday.", "negative": "I should mention that your homework is expected to be handed in by Monday.", "topic": "school"}
+{"id": "concise-wordy-132", "positive": "The exam starts at nine.", "negative": "The exam, according to the timetable, is due to begin at around nine o'clock.", "topic": "school"}
+{"id": "concise-wordy-133", "positive": "Read chapter four.", "negative": "For next time, it would be good if you could take a look at and read through chapter four.", "topic": "school"}
+{"id": "concise-wordy-134", "positive": "She passed her test.", "negative": "I am happy to report that she managed to pass the test that she took.", "topic": "school"}
+{"id": "concise-wordy-135", "positive": "Class begins at eight.", "negative": "The class, as a rule, gets started at roughly eight in the morning.", "topic": "school"}
+{"id": "concise-wordy-136", "positive": "Bring a pencil.", "negative": "You will need to remember that it is necessary to bring a pencil with you.", "topic": "school"}
+{"id": "concise-wordy-137", "positive": "He forgot his book.", "negative": "It turns out that he went and forgot to bring his book along.", "topic": "school"}
+{"id": "concise-wordy-138", "positive": "The school closes at three.", "negative": "The school, in normal circumstances, closes its doors at about three in the afternoon.", "topic": "school"}
+{"id": "concise-wordy-139", "positive": "Write your name on the paper.", "negative": "The first thing you should do is to take your pen and write your name on the paper.", "topic": "school"}
+{"id": "concise-wordy-140", "positive": "The trip is on Friday.", "negative": "The school trip is, I understand, going to be taking place on Friday.", "topic": "school"}
+{"id": "concise-wordy-141", "positive": "The tap is leaking.", "negative": "There is a tap which, I have noticed, seems to have developed a leak.", "topic": "home-repairs"}
+{"id": "concise-wordy-142", "positive": "Paint the door blue.", "negative": "It would look rather nice if you could paint the door, and the colour I have in mind is blue.", "topic": "home-repairs"}
+{"id": "concise-wordy-143", "positive": "The roof needs fixing.", "negative": "I think it is fair to say that the roof is in need of some fixing.", "topic": "home-repairs"}
+{"id": "concise-wordy-144", "positive": "Turn off the water first.", "negative": "Before you start, it is important that you first of all turn off the water supply.", "topic": "home-repairs"}
+{"id": "concise-wordy-145", "positive": "The window is stuck.", "negative": "The window has, for some reason, become stuck and will not move.", "topic": "home-repairs"}
+{"id": "concise-wordy-146", "positive": "I changed the light bulb.", "negative": "I went ahead and changed the light bulb for a new one.", "topic": "home-repairs"}
+{"id": "concise-wordy-147", "positive": "A pipe burst in the kitchen.", "negative": "In the kitchen, a pipe happened to burst without any warning.", "topic": "home-repairs"}
+{"id": "concise-wordy-148", "positive": "We need a new boiler.", "negative": "It seems to us that we are in need of getting a new boiler.", "topic": "home-repairs"}
+{"id": "concise-wordy-149", "positive": "The fence is rotten.", "negative": "The fence has, over time, become rather rotten and is in poor condition.", "topic": "home-repairs"}
+{"id": "concise-wordy-150", "positive": "Call a plumber.", "negative": "The best course of action may be to get in touch with a plumber and call one out.", "topic": "home-repairs"}
+{"id": "concise-wordy-151", "positive": "The bus is late.", "negative": "The bus, which is supposed to be here by now, appears to be running late.", "topic": "transport"}
+{"id": "concise-wordy-152", "positive": "Take the number nine bus.", "negative": "The bus that you will want to take is, I believe, the number nine.", "topic": "transport"}
+{"id": "concise-wordy-153", "positive": "My car will not start.", "negative": "I am having some trouble because my car, for whatever reason, will not start.", "topic": "transport"}
+{"id": "concise-wordy-154", "positive": "The road is closed.", "negative": "The road, I have been told, has been closed to traffic at the moment.", "topic": "transport"}
+{"id": "concise-wordy-155", "positive": "We cycled to work.", "negative": "This morning, we decided to cycle in order to get ourselves to work.", "topic": "transport"}
+{"id": "concise-wordy-156", "positive": "The train was cancelled.", "negative": "Unfortunately, the train that we had planned on catching was cancelled.", "topic": "transport"}
+{"id": "concise-wordy-157", "positive": "Park behind the shop.", "negative": "You can park your car in the area that is situated behind the shop.", "topic": "transport"}
+{"id": "concise-wordy-158", "positive": "The ferry sails at six.", "negative": "The ferry, as far as I know, is scheduled to sail at about six.", "topic": "transport"}
+{"id": "concise-wordy-159", "positive": "I missed my stop.", "negative": "I somehow managed to go past the stop where I was meant to get off.", "topic": "transport"}
+{"id": "concise-wordy-160", "positive": "Fill the tank before the trip.", "negative": "Before you set off on the trip, it is advisable to fill up the tank with fuel.", "topic": "transport"}
+{"id": "concise-wordy-161", "positive": "The shop closes at five.", "negative": "The shop, I believe, usually closes its doors at around five in the afternoon.", "topic": "shopping"}
+{"id": "concise-wordy-162", "positive": "I bought new shoes.", "negative": "I went along and ended up buying myself a pair of new shoes.", "topic": "shopping"}
+{"id": "concise-wordy-163", "positive": "Do you have this in blue?", "negative": "I was wondering whether you happen to have this particular item available in blue?", "topic": "shopping"}
+{"id": "concise-wordy-164", "positive": "The sale ends Sunday.", "negative": "The sale that is currently on is due to come to an end on Sunday.", "topic": "shopping"}
+{"id": "concise-wordy-165", "positive": "I need a bigger size.", "negative": "I think I might possibly need to try a size that is rather bigger than this one.", "topic": "shopping"}
+{"id": "concise-wordy-166", "positive": "Use the self-service till.", "negative": "You are welcome to make use of the till that is for self-service if you would like to.", "topic": "shopping"}
+{"id": "concise-wordy-167", "positive": "The milk is on offer.", "negative": "The milk happens to be on offer at the moment at a reduced price.", "topic": "shopping"}
+{"id": "concise-wordy-168", "positive": "Keep your receipt.", "negative": "It is a good idea to hold on to and keep your receipt safe.", "topic": "shopping"}
+{"id": "concise-wordy-169", "positive": "We sell fresh bread.", "negative": "Among the things that we sell, we have bread that is fresh.", "topic": "shopping"}
+{"id": "concise-wordy-170", "positive": "She chose the red scarf.", "negative": "After a good deal of thought, she made the decision to choose the red scarf.", "topic": "shopping"}
+{"id": "concise-wordy-171", "positive": "Water the plants daily.", "negative": "It is important that you remember to give the plants some water each and every day.", "topic": "gardening"}
+{"id": "concise-wordy-172", "positive": "Plant the seeds in spring.", "negative": "The best time to go about planting the seeds is generally in the spring.", "topic": "gardening"}
+{"id": "concise-wordy-173", "positive": "The roses need pruning.", "negative": "The roses are at a stage where they are really in need of some pruning.", "topic": "gardening"}
+{"id": "concise-wordy-174", "positive": "I mowed the lawn.", "negative": "I went out and spent some time mowing the lawn.", "topic": "gardening"}
+{"id": "concise-wordy-175", "positive": "Slugs ate the lettuce.", "negative": "It seems that slugs have been in the garden and have eaten the lettuce.", "topic": "gardening"}
+{"id": "concise-wordy-176", "positive": "Dig the bed deeply.", "negative": "You will need to dig the bed over and make sure you go down deeply.", "topic": "gardening"}
+{"id": "concise-wordy-177", "positive": "The tomatoes are ripe.", "negative": "The tomatoes have, I am glad to say, now reached the point of being ripe.", "topic": "gardening"}
+{"id": "concise-wordy-178", "positive": "Cover the plants tonight.", "negative": "You should think about covering the plants over tonight.", "topic": "gardening"}
+{"id": "concise-wordy-179", "positive": "We have a small greenhouse.", "negative": "In our garden, we happen to have a greenhouse that is rather small.", "topic": "gardening"}
+{"id": "concise-wordy-180", "positive": "Pull out the weeds.", "negative": "It would be a good thing to go through and pull out all of the weeds.", "topic": "gardening"}
+{"id": "concise-wordy-181", "positive": "The concert starts at eight.", "negative": "The concert, if I remember rightly, is going to start at around eight.", "topic": "music"}
+{"id": "concise-wordy-182", "positive": "I play the piano.", "negative": "I am a person who plays the piano, and I do so fairly often.", "topic": "music"}
+{"id": "concise-wordy-183", "positive": "Turn the music down.", "negative": "Would it be possible for you to turn the music down just a little bit?", "topic": "music"}
+{"id": "concise-wordy-184", "positive": "She sings in a choir.", "negative": "She is a member of a choir, in which she sings.", "topic": "music"}
+{"id": "concise-wordy-185", "positive": "The band played two encores.", "negative": "At the end, the band came back and played an encore, and then did so a second time.", "topic": "music"}
+{"id": "concise-wordy-186", "positive": "Tune your guitar.", "negative": "Before we start, it is a good idea to tune your guitar so that it sounds right.", "topic": "music"}
+{"id": "concise-wordy-187", "positive": "We rehearse on Thursdays.", "negative": "Our rehearsals, as a rule, take place on Thursdays.", "topic": "music"}
+{"id": "concise-wordy-188", "positive": "He wrote the song himself.", "negative": "It was he himself who sat down and wrote the song on his own.", "topic": "music"}
+{"id": "concise-wordy-189", "positive": "The drums are too loud.", "negative": "I would say that the drums are, quite honestly, a little bit too loud.", "topic": "music"}
+{"id": "concise-wordy-190", "positive": "Buy tickets online.", "negative": "You are able to purchase your tickets if you go online and do it there.", "topic": "music"}
+{"id": "concise-wordy-191", "positive": "Feed the cat at six.", "negative": "It would be great if you could remember to give the cat its food at around six.", "topic": "pets"}
+{"id": "concise-wordy-192", "positive": "The dog needs a walk.", "negative": "The dog is at the stage now where he is in need of a walk.", "topic": "pets"}
+{"id": "concise-wordy-193", "positive": "Our rabbit is white.", "negative": "The rabbit that we have is one that is white in colour.", "topic": "pets"}
+{"id": "concise-wordy-194", "positive": "She adopted a kitten.", "negative": "She went along and took the decision to adopt a kitten.", "topic": "pets"}
+{"id": "concise-wordy-195", "positive": "Keep dogs on a lead.", "negative": "It is a requirement that dogs be kept on a lead at all times.", "topic": "pets"}
+{"id": "concise-wordy-196", "positive": "The hamster escaped.", "negative": "The hamster, somehow, found a way to get out and escape.", "topic": "pets"}
+{"id": "concise-wordy-197", "positive": "I took the dog to the vet.", "negative": "I went and took the dog along to the vet.", "topic": "pets"}
+{"id": "concise-wordy-198", "positive": "The parrot can talk.", "negative": "It is quite remarkable, but the parrot is able to talk.", "topic": "pets"}
+{"id": "concise-wordy-199", "positive": "Clean the fish tank weekly.", "negative": "It is a good idea to clean out the fish tank on a weekly basis.", "topic": "pets"}
+{"id": "concise-wordy-200", "positive": "He loves his puppy.", "negative": "He is very fond of his puppy and loves it a great deal.", "topic": "pets"}
+{"id": "concise-wordy-201", "positive": "The fete is on Saturday.", "negative": "The summer fete is, as I understand it, going to be held on Saturday.", "topic": "community"}
+{"id": "concise-wordy-202", "positive": "Volunteers are needed.", "negative": "We are in the position of being in need of some volunteers to help out.", "topic": "community"}
+{"id": "concise-wordy-203", "positive": "The library is open daily.", "negative": "The library is open for use on each and every day.", "topic": "community"}
+{"id": "concise-wordy-204", "positive": "The meeting is at seven.", "negative": "The meeting, I believe, will be starting at about seven.", "topic": "community"}
+{"id": "concise-wordy-205", "positive": "Please recycle your cans.", "negative": "We would be most grateful if you could recycle your cans.", "topic": "community"}
+{"id": "concise-wordy-206", "positive": "The park is being renovated.", "negative": "At the moment, work is being done on the park in order to renovate it.", "topic": "community"}
+{"id": "concise-wordy-207", "positive": "Join the walking group.", "negative": "We would love you to think about coming along and joining our walking group.", "topic": "community"}
+{"id": "concise-wordy-208", "positive": "The bus stop has moved.", "negative": "The bus stop, it seems, has been moved to a new location.", "topic": "community"}
+{"id": "concise-wordy-209", "positive": "Donate to the food bank.", "negative": "If you are able to, it would be wonderful to make a donation to the food bank.", "topic": "community"}
+{"id": "concise-wordy-210", "positive": "The hall seats two hundred.", "negative": "The hall that we have is able to provide seating for about two hundred people.", "topic": "community"}
+{"id": "concise-wordy-211", "positive": "I finished the novel.", "negative": "I am pleased to say that I have now come to the end of the novel and finished it.", "topic": "books"}
+{"id": "concise-wordy-212", "positive": "The book is overdue.", "negative": "The book that you borrowed has, I am afraid, gone past the date it was due back.", "topic": "books"}
+{"id": "concise-wordy-213", "positive": "She wrote a poem.", "negative": "She sat down and put together a poem that she wrote.", "topic": "books"}
+{"id": "concise-wordy-214", "positive": "Read the first page.", "negative": "It would be good if you could take a look at the first page and read it.", "topic": "books"}
+{"id": "concise-wordy-215", "positive": "The library closes at six.", "negative": "The library, as a rule, closes its doors at around six.", "topic": "books"}
+{"id": "concise-wordy-216", "positive": "I loved the ending.", "negative": "To be honest, I really did love the ending of it.", "topic": "books"}
+{"id": "concise-wordy-217", "positive": "He writes detective stories.", "negative": "He is an author who writes stories about detectives.", "topic": "books"}
+{"id": "concise-wordy-218", "positive": "The sequel is better.", "negative": "It is my opinion that the sequel is, if anything, rather better.", "topic": "books"}
+{"id": "concise-wordy-219", "positive": "Return the book on Monday.", "negative": "You will need to bring the book back and return it on Monday.", "topic": "books"}
+{"id": "concise-wordy-220", "positive": "The story is set in Wales.", "negative": "The story, so far as I can tell, takes place in Wales.", "topic": "books"}

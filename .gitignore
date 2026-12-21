@@ -1,0 +1,65 @@
+# dependencies & build
+node_modules/
+dist/
+build/
+*.log
+
+# environment
+.env
+.env.*
+
+# python (convert pipeline)
+.venv/
+.venv*/
+venv/
+__pycache__/
+*.pyc
+*.egg-info/
+
+# model weights & large artifacts (hosted on HF Hub, not committed)
+*.bin
+weights.bin
+weights.*.bin
+dist/weights/
+
+# test fixtures that are large binaries
+tests/fixtures/reference/*.npy
+tests/fixtures/reference/*.bin
+
+# editor / OS
+.DS_Store
+Thumbs.db
+*.swp
+.vscode/
+.idea/
+
+# vitest browser failure screenshots
+tests/**/__screenshots__/
+
+# converted weights (canonical location) and dev-served copy
+weights/
+public/*.bin
+.omnis-swarm/
+
+# rust
+target/
+*.rs.bk
+*.prof*
+
+# benchmark raw output and local caches
+results/raw/
+.cache/
+
+# fixtures are tracked even when their extension is ignored above
+!tests/fixtures/**
+!crates/**/tests/fixtures/**
+
+# golden internals-stream frames are small and must stay tracked
+!web/visualiser/test/fixtures/*.bin
+
+# visualiser build output, embedded into the server (pnpm build:visualiser)
+crates/omnis-lens-server/assets/*
+!crates/omnis-lens-server/assets/README.txt
+
+# Raw demo captures (frames, master); the encoded videos are kept
+docs/launch/video/capture-*/

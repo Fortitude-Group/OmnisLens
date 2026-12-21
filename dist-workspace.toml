@@ -1,0 +1,41 @@
+# Release pipeline for OmnisLens (T096), built with dist (cargo-dist) 0.34.0.
+# `dist generate` writes .github/workflows/release.yml from this file; edit here, never there.
+# Publishing a release is an owner-gated production change (Constitution X): the workflow only
+# runs a full release when a version tag is pushed, and pull requests get a plan-only run.
+
+[workspace]
+members = ["cargo:."]
+
+[dist]
+# The version of dist the workflow installs.
+cargo-dist-version = "0.34.0"
+ci = "github"
+hosting = ["github"]
+
+# Shell and PowerShell one-liners, a Homebrew formula (needs the tap repo and a
+# HOMEBREW_TAP_TOKEN secret before the first tag) and a Windows MSI.
+installers = ["shell", "powershell", "homebrew", "msi"]
+tap = "Fortitude-Group/homebrew-tap"
+publish-jobs = ["homebrew"]
+
+# plan.md: Windows x64, macOS 13+ on Apple silicon, Linux x86_64 and arm64 (glibc).
+targets = [
+  "x86_64-pc-windows-msvc",
+  "aarch64-apple-darwin",
+  "x86_64-unknown-linux-gnu",
+  "aarch64-unknown-linux-gnu",
+]
+
+# `oil` goes to ~/.cargo/bin when Cargo is there, otherwise ~/.local/bin.
+install-path = ["$CARGO_HOME/bin", "~/.local/bin"]
+install-updater = false
+
+# The visualiser has to be built before cargo build so rust-embed finds
+# crates/omnis-lens-server/assets (git-ignored). The steps live in .github/build-setup.yml.
+github-build-setup = "../build-setup.yml"
+
+# Check the release plan on every pull request without building anything.
+pr-run-mode = "plan"
+
+[dist.github-custom-runners]
+global = "ubuntu-latest"

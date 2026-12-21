@@ -1,0 +1,220 @@
+{"id": "formal-casual-001", "positive": "I would be grateful if you could send me the report by Friday afternoon.", "negative": "Can you send me the report by Friday afternoon?", "topic": "work"}
+{"id": "formal-casual-002", "positive": "Please accept my apologies for missing this morning's meeting.", "negative": "Sorry I missed the meeting this morning.", "topic": "work"}
+{"id": "formal-casual-003", "positive": "We regret to inform you that the deadline has been moved forward by two days.", "negative": "Heads up, the deadline's been moved up by two days.", "topic": "work"}
+{"id": "formal-casual-004", "positive": "I should like to request a day of annual leave next Thursday.", "negative": "Could I take next Thursday off?", "topic": "work"}
+{"id": "formal-casual-005", "positive": "Kindly confirm that you have received the attached document.", "negative": "Let me know you got the attached document.", "topic": "work"}
+{"id": "formal-casual-006", "positive": "The team has completed the first phase of the project ahead of schedule.", "negative": "We've wrapped up the first part of the project early.", "topic": "work"}
+{"id": "formal-casual-007", "positive": "I am writing to enquire whether the vacancy is still open.", "negative": "Just checking whether the job's still going.", "topic": "work"}
+{"id": "formal-casual-008", "positive": "Would you be so kind as to review my proposal before the end of the week?", "negative": "Mind having a look at my proposal before the end of the week?", "topic": "work"}
+{"id": "formal-casual-009", "positive": "I am afraid I shall be unable to attend the conference this year.", "negative": "Sorry, I won't make the conference this year.", "topic": "work"}
+{"id": "formal-casual-010", "positive": "Our department requires additional staff in order to meet the new demand.", "negative": "We need more people in our department to cope with the new demand.", "topic": "work"}
+{"id": "formal-casual-011", "positive": "We would like to reserve a double room for three nights from the fourteenth.", "negative": "We'd like to book a double room for three nights from the fourteenth.", "topic": "travel"}
+{"id": "formal-casual-012", "positive": "Could you please inform me of the time at which the last train departs?", "negative": "What time does the last train leave?", "topic": "travel"}
+{"id": "formal-casual-013", "positive": "I regret that our flight has been delayed by approximately two hours.", "negative": "Our flight's been delayed by about two hours, sadly.", "topic": "travel"}
+{"id": "formal-casual-014", "positive": "Please ensure that your passport is valid for at least six months beyond your date of travel.", "negative": "Make sure your passport's good for at least six months after you travel.", "topic": "travel"}
+{"id": "formal-casual-015", "positive": "We arrived at the hotel shortly after midday and were shown to our room.", "negative": "We got to the hotel just after noon and they showed us to our room.", "topic": "travel"}
+{"id": "formal-casual-016", "positive": "May I enquire whether breakfast is included in the price of the room?", "negative": "Is breakfast included in the room price?", "topic": "travel"}
+{"id": "formal-casual-017", "positive": "The coach to the airport departs from the main entrance every thirty minutes.", "negative": "The coach to the airport goes from the front entrance every half hour.", "topic": "travel"}
+{"id": "formal-casual-018", "positive": "I would appreciate a window seat, if one is available.", "negative": "Could I have a window seat if there's one going?", "topic": "travel"}
+{"id": "formal-casual-019", "positive": "Travellers are advised to arrive at the terminal at least two hours before departure.", "negative": "You'll want to get to the terminal at least two hours before you fly.", "topic": "travel"}
+{"id": "formal-casual-020", "positive": "We were most impressed by the view from the summit of the mountain.", "negative": "The view from the top of the mountain was brilliant.", "topic": "travel"}
+{"id": "formal-casual-021", "positive": "Please preheat the oven to one hundred and eighty degrees before you begin.", "negative": "Get the oven on to one hundred and eighty before you start.", "topic": "cooking"}
+{"id": "formal-casual-022", "positive": "I would recommend allowing the dough to rest for a further twenty minutes.", "negative": "Leave the dough to rest for another twenty minutes.", "topic": "cooking"}
+{"id": "formal-casual-023", "positive": "The sauce should be simmered gently until it has thickened.", "negative": "Let the sauce bubble away gently until it thickens.", "topic": "cooking"}
+{"id": "formal-casual-024", "positive": "Might I suggest adding a little more salt to the soup?", "negative": "Maybe stick a bit more salt in the soup?", "topic": "cooking"}
+{"id": "formal-casual-025", "positive": "Kindly refrain from opening the oven door while the soufflé is rising.", "negative": "Don't open the oven door while the soufflé's rising.", "topic": "cooking"}
+{"id": "formal-casual-026", "positive": "I prepared a vegetable curry for the guests this evening.", "negative": "I made a veg curry for the guests tonight.", "topic": "cooking"}
+{"id": "formal-casual-027", "positive": "The recipe requires two eggs, a cup of flour and a pinch of salt.", "negative": "You need two eggs, a cup of flour and a pinch of salt for this.", "topic": "cooking"}
+{"id": "formal-casual-028", "positive": "Would you care for a second helping of the casserole?", "negative": "Fancy seconds of the casserole?", "topic": "cooking"}
+{"id": "formal-casual-029", "positive": "Allow the cake to cool completely prior to applying the icing.", "negative": "Let the cake cool right down before you ice it.", "topic": "cooking"}
+{"id": "formal-casual-030", "positive": "The fish ought to be cooked for approximately four minutes on each side.", "negative": "Give the fish about four minutes each side.", "topic": "cooking"}
+{"id": "formal-casual-031", "positive": "I am experiencing difficulty connecting to the wireless network.", "negative": "I can't get on the wifi.", "topic": "tech-support"}
+{"id": "formal-casual-032", "positive": "Please restart your device and attempt to log in once more.", "negative": "Try restarting your device and logging in again.", "topic": "tech-support"}
+{"id": "formal-casual-033", "positive": "Your password must contain at least twelve characters, including one number.", "negative": "Your password needs twelve characters or more, with a number in it.", "topic": "tech-support"}
+{"id": "formal-casual-034", "positive": "The printer appears to have run out of paper.", "negative": "Looks like the printer's out of paper.", "topic": "tech-support"}
+{"id": "formal-casual-035", "positive": "We recommend that you install the latest update at your earliest convenience.", "negative": "You should install the latest update when you get a chance.", "topic": "tech-support"}
+{"id": "formal-casual-036", "positive": "I would be obliged if you could reset my account password.", "negative": "Can you reset my account password for me?", "topic": "tech-support"}
+{"id": "formal-casual-037", "positive": "The application terminated unexpectedly while I was saving my work.", "negative": "The app crashed on me while I was saving my work.", "topic": "tech-support"}
+{"id": "formal-casual-038", "positive": "Please do not hesitate to contact the helpdesk should the problem persist.", "negative": "Give the helpdesk a shout if it keeps happening.", "topic": "tech-support"}
+{"id": "formal-casual-039", "positive": "The file could not be opened because it appears to be corrupted.", "negative": "I can't open the file, it seems to be corrupted.", "topic": "tech-support"}
+{"id": "formal-casual-040", "positive": "Your request has been logged and will be attended to shortly.", "negative": "We've noted your request and we'll sort it soon.", "topic": "tech-support"}
+{"id": "formal-casual-041", "positive": "The experiment demonstrated that the solution became more acidic over time.", "negative": "The experiment showed the solution got more acidic as time went on.", "topic": "science"}
+{"id": "formal-casual-042", "positive": "It is widely accepted that the universe began approximately fourteen billion years ago.", "negative": "Most people agree the universe started around fourteen billion years ago.", "topic": "science"}
+{"id": "formal-casual-043", "positive": "The samples were stored at a constant temperature throughout the study.", "negative": "We kept the samples at the same temperature the whole way through.", "topic": "science"}
+{"id": "formal-casual-044", "positive": "I am inclined to believe that the results were affected by contamination.", "negative": "I reckon the results were thrown off by contamination.", "topic": "science"}
+{"id": "formal-casual-045", "positive": "Water boils at a lower temperature at high altitude.", "negative": "Water boils at a lower temperature when you're up high.", "topic": "science"}
+{"id": "formal-casual-046", "positive": "The researchers observed a significant increase in the growth of the plants.", "negative": "The researchers saw the plants grow a lot more.", "topic": "science"}
+{"id": "formal-casual-047", "positive": "Please record each measurement in the table provided.", "negative": "Write each measurement in the table.", "topic": "science"}
+{"id": "formal-casual-048", "positive": "The telescope is capable of detecting extremely faint objects.", "negative": "The telescope can pick up really faint objects.", "topic": "science"}
+{"id": "formal-casual-049", "positive": "One must take care not to confuse correlation with causation.", "negative": "Don't mix up correlation and causation.", "topic": "science"}
+{"id": "formal-casual-050", "positive": "We shall repeat the trial in order to verify the outcome.", "negative": "We'll run the trial again to check the result.", "topic": "science"}
+{"id": "formal-casual-051", "positive": "The home side secured a narrow victory in the final minutes of the match.", "negative": "The home team scraped a win in the last few minutes.", "topic": "sport"}
+{"id": "formal-casual-052", "positive": "I would be delighted to join your team for the tournament.", "negative": "I'd love to join your team for the tournament.", "topic": "sport"}
+{"id": "formal-casual-053", "positive": "Players are requested to arrive for training no later than six o'clock.", "negative": "Players need to be at training by six at the latest.", "topic": "sport"}
+{"id": "formal-casual-054", "positive": "The match was postponed owing to heavy rain.", "negative": "They called off the match because of the heavy rain.", "topic": "sport"}
+{"id": "formal-casual-055", "positive": "She completed the marathon in under four hours.", "negative": "She ran the marathon in under four hours.", "topic": "sport"}
+{"id": "formal-casual-056", "positive": "Could you kindly tell me where the changing rooms are located?", "negative": "Where are the changing rooms, please?", "topic": "sport"}
+{"id": "formal-casual-057", "positive": "The referee awarded a penalty following a foul in the area.", "negative": "The ref gave a penalty after a foul in the box.", "topic": "sport"}
+{"id": "formal-casual-058", "positive": "It is essential to stretch thoroughly before commencing exercise.", "negative": "You really should stretch properly before you start exercising.", "topic": "sport"}
+{"id": "formal-casual-059", "positive": "Our captain sustained an injury during the second half.", "negative": "Our captain got hurt in the second half.", "topic": "sport"}
+{"id": "formal-casual-060", "positive": "We cordially invite you to the annual sports day on Saturday.", "negative": "Come along to the annual sports day on Saturday.", "topic": "sport"}
+{"id": "formal-casual-061", "positive": "I should like to make an appointment to see the doctor next week.", "negative": "I'd like to book a doctor's appointment for next week.", "topic": "health-admin"}
+{"id": "formal-casual-062", "positive": "Please bring a list of your current medications to the appointment.", "negative": "Bring a list of the medicines you're on to the appointment.", "topic": "health-admin"}
+{"id": "formal-casual-063", "positive": "Your test results will be sent to you within ten working days.", "negative": "You'll get your test results within ten working days.", "topic": "health-admin"}
+{"id": "formal-casual-064", "positive": "I am writing to cancel my appointment on the third of March.", "negative": "I'm writing to cancel my appointment on the third of March.", "topic": "health-admin"}
+{"id": "formal-casual-065", "positive": "The clinic is closed on public holidays.", "negative": "The clinic shuts on bank holidays.", "topic": "health-admin"}
+{"id": "formal-casual-066", "positive": "Kindly arrive fifteen minutes early to complete the registration form.", "negative": "Get there fifteen minutes early to fill in the registration form.", "topic": "health-admin"}
+{"id": "formal-casual-067", "positive": "I would like to request a repeat prescription for my regular tablets.", "negative": "Can I get a repeat prescription for my usual tablets?", "topic": "health-admin"}
+{"id": "formal-casual-068", "positive": "The receptionist advised me that the next available slot was on Tuesday.", "negative": "The receptionist said the next free slot was Tuesday.", "topic": "health-admin"}
+{"id": "formal-casual-069", "positive": "You are required to present proof of address at registration.", "negative": "You'll need to show proof of address when you register.", "topic": "health-admin"}
+{"id": "formal-casual-070", "positive": "Might I ask whether the surgery offers evening appointments?", "negative": "Does the surgery do evening appointments?", "topic": "health-admin"}
+{"id": "formal-casual-071", "positive": "I would like to transfer two hundred pounds from my savings account.", "negative": "I want to move two hundred pounds out of my savings.", "topic": "money"}
+{"id": "formal-casual-072", "positive": "Your payment is due on the first of each month.", "negative": "Your payment's due on the first of every month.", "topic": "money"}
+{"id": "formal-casual-073", "positive": "Unfortunately, there are insufficient funds in the account to complete this transaction.", "negative": "Sorry, there isn't enough in the account to go through with this.", "topic": "money"}
+{"id": "formal-casual-074", "positive": "Could you please provide a statement for the last three months?", "negative": "Can I get a statement for the last three months?", "topic": "money"}
+{"id": "formal-casual-075", "positive": "We have reduced the monthly fee in order to attract new customers.", "negative": "We've cut the monthly fee to bring in new customers.", "topic": "money"}
+{"id": "formal-casual-076", "positive": "I shall settle the invoice by the end of the month.", "negative": "I'll pay the invoice by the end of the month.", "topic": "money"}
+{"id": "formal-casual-077", "positive": "It would be prudent to set aside a portion of your income each month.", "negative": "It's smart to put a bit of your pay aside every month.", "topic": "money"}
+{"id": "formal-casual-078", "positive": "The interest rate will be reviewed annually.", "negative": "The interest rate gets looked at every year.", "topic": "money"}
+{"id": "formal-casual-079", "positive": "I wish to dispute a charge that appeared on my statement.", "negative": "I want to query a charge that showed up on my statement.", "topic": "money"}
+{"id": "formal-casual-080", "positive": "Please find enclosed a cheque for the sum of fifty pounds.", "negative": "Here's a cheque for fifty pounds.", "topic": "money"}
+{"id": "formal-casual-081", "positive": "My grandmother celebrated her eightieth birthday last weekend.", "negative": "My gran turned eighty last weekend.", "topic": "family"}
+{"id": "formal-casual-082", "positive": "We would be honoured if you could attend our daughter's wedding.", "negative": "We'd be thrilled if you could come to our daughter's wedding.", "topic": "family"}
+{"id": "formal-casual-083", "positive": "My brother has recently relocated to Manchester for work.", "negative": "My brother's just moved to Manchester for work.", "topic": "family"}
+{"id": "formal-casual-084", "positive": "I am pleased to announce that we are expecting a baby in June.", "negative": "We're having a baby in June, and we're pleased about it.", "topic": "family"}
+{"id": "formal-casual-085", "positive": "Please convey my best wishes to your parents.", "negative": "Say hello to your mum and dad for me.", "topic": "family"}
+{"id": "formal-casual-086", "positive": "Our children are currently on holiday with their grandparents.", "negative": "The kids are away on holiday with their grandparents.", "topic": "family"}
+{"id": "formal-casual-087", "positive": "I regret that I cannot visit you this weekend as I have a prior engagement.", "negative": "I can't come and see you this weekend, I've already got something on.", "topic": "family"}
+{"id": "formal-casual-088", "positive": "My sister is studying medicine at university.", "negative": "My sister's doing medicine at uni.", "topic": "family"}
+{"id": "formal-casual-089", "positive": "We gathered at my uncle's house for the festive meal.", "negative": "We all met at my uncle's place for the Christmas dinner.", "topic": "family"}
+{"id": "formal-casual-090", "positive": "Would you mind collecting the children from school this afternoon?", "negative": "Could you pick the kids up from school this afternoon?", "topic": "family"}
+{"id": "formal-casual-091", "positive": "It is expected to rain heavily throughout the afternoon.", "negative": "It's going to chuck it down all afternoon.", "topic": "weather"}
+{"id": "formal-casual-092", "positive": "The temperature fell sharply after sunset.", "negative": "It got really cold once the sun went down.", "topic": "weather"}
+{"id": "formal-casual-093", "positive": "I believe it would be advisable to bring an umbrella.", "negative": "You'd better bring an umbrella.", "topic": "weather"}
+{"id": "formal-casual-094", "positive": "A thick fog descended upon the valley at dawn.", "negative": "A thick fog settled over the valley at first light.", "topic": "weather"}
+{"id": "formal-casual-095", "positive": "The forecast suggests that conditions will improve by the weekend.", "negative": "The forecast says it'll get better by the weekend.", "topic": "weather"}
+{"id": "formal-casual-096", "positive": "Strong winds have caused disruption to ferry services.", "negative": "The strong winds have messed up the ferry services.", "topic": "weather"}
+{"id": "formal-casual-097", "positive": "It was an unusually warm evening for the time of year.", "negative": "It was a really warm evening for this time of year.", "topic": "weather"}
+{"id": "formal-casual-098", "positive": "Residents are advised to remain indoors until the storm has passed.", "negative": "People should stay inside until the storm's gone.", "topic": "weather"}
+{"id": "formal-casual-099", "positive": "Snow fell steadily overnight and covered the entire village.", "negative": "It snowed all night and the whole village is white.", "topic": "weather"}
+{"id": "formal-casual-100", "positive": "I find the humidity rather uncomfortable at present.", "negative": "The humidity's pretty uncomfortable right now.", "topic": "weather"}
+{"id": "formal-casual-101", "positive": "The castle was constructed in the twelfth century to defend the border.", "negative": "They built the castle in the twelfth century to guard the border.", "topic": "history"}
+{"id": "formal-casual-102", "positive": "The treaty was signed after several months of negotiation.", "negative": "They signed the treaty after months of talks.", "topic": "history"}
+{"id": "formal-casual-103", "positive": "Historians generally agree that the plague reached the town in the autumn.", "negative": "Historians mostly agree the plague got to the town in the autumn.", "topic": "history"}
+{"id": "formal-casual-104", "positive": "The bridge was destroyed during the war and was rebuilt in the nineteen fifties.", "negative": "The bridge was blown up in the war and rebuilt in the nineteen fifties.", "topic": "history"}
+{"id": "formal-casual-105", "positive": "It is recorded that the king visited the abbey on several occasions.", "negative": "The records say the king went to the abbey a few times.", "topic": "history"}
+{"id": "formal-casual-106", "positive": "The museum holds an extensive collection of Roman coins.", "negative": "The museum has loads of Roman coins.", "topic": "history"}
+{"id": "formal-casual-107", "positive": "The railway transformed the economy of the region.", "negative": "The railway changed the whole economy round here.", "topic": "history"}
+{"id": "formal-casual-108", "positive": "I am studying the causes of the revolution for my examination.", "negative": "I'm looking into why the revolution happened for my exam.", "topic": "history"}
+{"id": "formal-casual-109", "positive": "The city was founded by traders who settled beside the river.", "negative": "The city was started by traders who settled by the river.", "topic": "history"}
+{"id": "formal-casual-110", "positive": "Few records of the village survive from that period.", "negative": "Hardly any records of the village are left from then.", "topic": "history"}
+{"id": "formal-casual-111", "positive": "I have recently taken up watercolour painting.", "negative": "I've just started doing watercolours.", "topic": "hobbies"}
+{"id": "formal-casual-112", "positive": "Would you care to join our chess club on Wednesday evenings?", "negative": "Fancy joining our chess club on Wednesday evenings?", "topic": "hobbies"}
+{"id": "formal-casual-113", "positive": "She spends most weekends walking in the hills.", "negative": "She spends most weekends out walking in the hills.", "topic": "hobbies"}
+{"id": "formal-casual-114", "positive": "I am knitting a scarf for my nephew.", "negative": "I'm knitting a scarf for my nephew.", "topic": "hobbies"}
+{"id": "formal-casual-115", "positive": "The photography society meets on the first Monday of each month.", "negative": "The photography society meets on the first Monday every month.", "topic": "hobbies"}
+{"id": "formal-casual-116", "positive": "He assembled the model aircraft with remarkable care.", "negative": "He put the model plane together really carefully.", "topic": "hobbies"}
+{"id": "formal-casual-117", "positive": "I find that fishing is an excellent way to relax.", "negative": "Fishing's a great way to chill out.", "topic": "hobbies"}
+{"id": "formal-casual-118", "positive": "Do you happen to know where I might purchase some pottery clay?", "negative": "Do you know where I can get pottery clay?", "topic": "hobbies"}
+{"id": "formal-casual-119", "positive": "The choir rehearses every Thursday at the village hall.", "negative": "The choir practises every Thursday at the village hall.", "topic": "hobbies"}
+{"id": "formal-casual-120", "positive": "We completed the jigsaw puzzle in a single afternoon.", "negative": "We finished the jigsaw in one afternoon.", "topic": "hobbies"}
+{"id": "formal-casual-121", "positive": "Thank you for contacting us; we shall respond within two working days.", "negative": "Thanks for getting in touch, we'll reply within two working days.", "topic": "customer-service"}
+{"id": "formal-casual-122", "positive": "I am sorry to hear that your order arrived damaged.", "negative": "Sorry to hear your order turned up damaged.", "topic": "customer-service"}
+{"id": "formal-casual-123", "positive": "We would be happy to arrange a replacement free of charge.", "negative": "We'll gladly send you a replacement for free.", "topic": "customer-service"}
+{"id": "formal-casual-124", "positive": "Please quote your reference number when you telephone us.", "negative": "Give us your reference number when you ring.", "topic": "customer-service"}
+{"id": "formal-casual-125", "positive": "I should like to return the jacket I purchased last week.", "negative": "I'd like to send back the jacket I bought last week.", "topic": "customer-service"}
+{"id": "formal-casual-126", "positive": "Your complaint has been forwarded to the relevant department.", "negative": "We've passed your complaint on to the right team.", "topic": "customer-service"}
+{"id": "formal-casual-127", "positive": "Our opening hours are nine until five, Monday to Friday.", "negative": "We're open nine to five, Monday to Friday.", "topic": "customer-service"}
+{"id": "formal-casual-128", "positive": "I would like to speak with a manager, if that is possible.", "negative": "Could I speak to a manager, please?", "topic": "customer-service"}
+{"id": "formal-casual-129", "positive": "We apologise for any inconvenience this delay may have caused.", "negative": "Sorry for any hassle the delay has caused.", "topic": "customer-service"}
+{"id": "formal-casual-130", "positive": "A refund will be credited to your account within five working days.", "negative": "You'll get your refund in your account within five working days.", "topic": "customer-service"}
+{"id": "formal-casual-131", "positive": "Students are required to submit their essays by the end of the month.", "negative": "Students have to hand in their essays by the end of the month.", "topic": "school"}
+{"id": "formal-casual-132", "positive": "I should be grateful for an extension to the assignment deadline.", "negative": "Could I get a bit more time on the assignment, please?", "topic": "school"}
+{"id": "formal-casual-133", "positive": "The headteacher addressed the pupils during assembly.", "negative": "The head spoke to the pupils in assembly.", "topic": "school"}
+{"id": "formal-casual-134", "positive": "Homework must be completed prior to the next lesson.", "negative": "Get your homework done before the next lesson.", "topic": "school"}
+{"id": "formal-casual-135", "positive": "My son has been selected to represent the school in the debating competition.", "negative": "My son's been picked to speak for the school in the debating competition.", "topic": "school"}
+{"id": "formal-casual-136", "positive": "The library will remain open until eight o'clock during the examination period.", "negative": "The library stays open till eight during exams.", "topic": "school"}
+{"id": "formal-casual-137", "positive": "Please ensure that all mobile telephones are switched off in the classroom.", "negative": "Make sure phones are off in the classroom.", "topic": "school"}
+{"id": "formal-casual-138", "positive": "She obtained excellent marks in her mathematics examination.", "negative": "She got really good marks in her maths exam.", "topic": "school"}
+{"id": "formal-casual-139", "positive": "Parents are cordially invited to the school concert.", "negative": "Parents are welcome to come to the school concert.", "topic": "school"}
+{"id": "formal-casual-140", "positive": "The teacher explained the problem to the class in considerable detail.", "negative": "The teacher went through the problem with the class in lots of detail.", "topic": "school"}
+{"id": "formal-casual-141", "positive": "The tap in the kitchen has been dripping for several days.", "negative": "The kitchen tap's been dripping for days.", "topic": "home-repairs"}
+{"id": "formal-casual-142", "positive": "I should be obliged if you could repair the broken fence.", "negative": "Could you fix the broken fence?", "topic": "home-repairs"}
+{"id": "formal-casual-143", "positive": "The boiler requires servicing before the winter.", "negative": "The boiler needs a service before winter.", "topic": "home-repairs"}
+{"id": "formal-casual-144", "positive": "Please switch off the electricity before replacing the bulb.", "negative": "Turn the power off before you change the bulb.", "topic": "home-repairs"}
+{"id": "formal-casual-145", "positive": "A section of the ceiling has begun to sag in the bedroom.", "negative": "Part of the bedroom ceiling's started to sag.", "topic": "home-repairs"}
+{"id": "formal-casual-146", "positive": "The plumber is scheduled to call between nine and noon.", "negative": "The plumber's coming sometime between nine and noon.", "topic": "home-repairs"}
+{"id": "formal-casual-147", "positive": "I intend to repaint the hallway over the weekend.", "negative": "I'm going to repaint the hallway this weekend.", "topic": "home-repairs"}
+{"id": "formal-casual-148", "positive": "The front door lock is difficult to turn.", "negative": "The front door lock's stiff to turn.", "topic": "home-repairs"}
+{"id": "formal-casual-149", "positive": "It would be wise to treat the timber before applying the varnish.", "negative": "You'd best treat the wood before you put the varnish on.", "topic": "home-repairs"}
+{"id": "formal-casual-150", "positive": "We discovered a small leak beneath the bathroom sink.", "negative": "We found a little leak under the bathroom sink.", "topic": "home-repairs"}
+{"id": "formal-casual-151", "positive": "The bus service has been withdrawn on Sundays.", "negative": "They've stopped the buses on Sundays.", "topic": "transport"}
+{"id": "formal-casual-152", "positive": "Passengers are reminded to keep their belongings with them at all times.", "negative": "Keep your things with you at all times, please.", "topic": "transport"}
+{"id": "formal-casual-153", "positive": "The train to Leeds will depart from platform four.", "negative": "The Leeds train goes from platform four.", "topic": "transport"}
+{"id": "formal-casual-154", "positive": "I was obliged to take a taxi as the last bus had already left.", "negative": "I had to get a taxi because the last bus had gone.", "topic": "transport"}
+{"id": "formal-casual-155", "positive": "Cyclists must use the designated lane along the river.", "negative": "Cyclists have to use the bike lane by the river.", "topic": "transport"}
+{"id": "formal-casual-156", "positive": "The motorway was closed following an accident near the junction.", "negative": "The motorway was shut after a crash near the junction.", "topic": "transport"}
+{"id": "formal-casual-157", "positive": "Could you tell me which bus I should take to reach the hospital?", "negative": "Which bus do I get to the hospital?", "topic": "transport"}
+{"id": "formal-casual-158", "positive": "Our tickets entitle us to travel on any service after nine o'clock.", "negative": "Our tickets let us travel on any service after nine.", "topic": "transport"}
+{"id": "formal-casual-159", "positive": "The ferry crossing takes roughly ninety minutes.", "negative": "The ferry crossing takes about ninety minutes.", "topic": "transport"}
+{"id": "formal-casual-160", "positive": "Please give up your seat to anyone who requires it.", "negative": "Give up your seat for anyone who needs it.", "topic": "transport"}
+{"id": "formal-casual-161", "positive": "I am looking for a gift for my mother's birthday.", "negative": "I'm after a present for my mum's birthday.", "topic": "shopping"}
+{"id": "formal-casual-162", "positive": "Do you have this item available in a larger size?", "negative": "Have you got this in a bigger size?", "topic": "shopping"}
+{"id": "formal-casual-163", "positive": "The shop will be closed for stocktaking on Monday.", "negative": "The shop's shut on Monday for stocktaking.", "topic": "shopping"}
+{"id": "formal-casual-164", "positive": "I should like to pay by card, if I may.", "negative": "Can I pay by card?", "topic": "shopping"}
+{"id": "formal-casual-165", "positive": "The sale begins on Friday and continues until the end of the month.", "negative": "The sale starts Friday and runs to the end of the month.", "topic": "shopping"}
+{"id": "formal-casual-166", "positive": "Would you be able to wrap this as a present?", "negative": "Could you gift-wrap this for me?", "topic": "shopping"}
+{"id": "formal-casual-167", "positive": "These shoes are considerably more comfortable than my previous pair.", "negative": "These shoes are a lot comfier than my old pair.", "topic": "shopping"}
+{"id": "formal-casual-168", "positive": "I regret to say that the item you requested is out of stock.", "negative": "Sorry, the thing you wanted is out of stock.", "topic": "shopping"}
+{"id": "formal-casual-169", "positive": "The market is open every Saturday from eight until two.", "negative": "The market's on every Saturday from eight to two.", "topic": "shopping"}
+{"id": "formal-casual-170", "positive": "She purchased a pair of gloves for the journey.", "negative": "She bought some gloves for the trip.", "topic": "shopping"}
+{"id": "formal-casual-171", "positive": "The roses should be pruned in late winter.", "negative": "You should prune the roses in late winter.", "topic": "gardening"}
+{"id": "formal-casual-172", "positive": "I have planted a row of beans along the fence.", "negative": "I've put a row of beans in along the fence.", "topic": "gardening"}
+{"id": "formal-casual-173", "positive": "Please water the seedlings each morning.", "negative": "Water the seedlings every morning.", "topic": "gardening"}
+{"id": "formal-casual-174", "positive": "The lawn requires mowing at least once a week during summer.", "negative": "The lawn needs cutting at least once a week in summer.", "topic": "gardening"}
+{"id": "formal-casual-175", "positive": "We harvested a considerable quantity of apples this autumn.", "negative": "We picked loads of apples this autumn.", "topic": "gardening"}
+{"id": "formal-casual-176", "positive": "It would be advisable to cover the tender plants during frost.", "negative": "You'd better cover the delicate plants when there's frost.", "topic": "gardening"}
+{"id": "formal-casual-177", "positive": "The compost heap is located behind the shed.", "negative": "The compost heap's behind the shed.", "topic": "gardening"}
+{"id": "formal-casual-178", "positive": "I am hoping to grow tomatoes in the greenhouse this year.", "negative": "I'm hoping to grow tomatoes in the greenhouse this year.", "topic": "gardening"}
+{"id": "formal-casual-179", "positive": "Slugs have damaged a number of the lettuces.", "negative": "Slugs have eaten a few of the lettuces.", "topic": "gardening"}
+{"id": "formal-casual-180", "positive": "He dug the border thoroughly before planting the bulbs.", "negative": "He dug the border over properly before he put the bulbs in.", "topic": "gardening"}
+{"id": "formal-casual-181", "positive": "The orchestra performed a symphony by a celebrated composer.", "negative": "The orchestra played a symphony by a famous composer.", "topic": "music"}
+{"id": "formal-casual-182", "positive": "I have been learning to play the violin for two years.", "negative": "I've been learning the violin for two years.", "topic": "music"}
+{"id": "formal-casual-183", "positive": "Would you be willing to accompany me on the piano?", "negative": "Would you play the piano along with me?", "topic": "music"}
+{"id": "formal-casual-184", "positive": "The concert commences at half past seven.", "negative": "The concert starts at half past seven.", "topic": "music"}
+{"id": "formal-casual-185", "positive": "She sang the final verse with great feeling.", "negative": "She sang the last verse with real feeling.", "topic": "music"}
+{"id": "formal-casual-186", "positive": "Tickets for the recital may be purchased at the door.", "negative": "You can buy tickets for the recital at the door.", "topic": "music"}
+{"id": "formal-casual-187", "positive": "The drummer arrived late and the rehearsal was delayed.", "negative": "The drummer turned up late so the rehearsal started late.", "topic": "music"}
+{"id": "formal-casual-188", "positive": "I would be grateful if you could lower the volume.", "negative": "Could you turn the volume down?", "topic": "music"}
+{"id": "formal-casual-189", "positive": "The guitar needs to be tuned before we begin.", "negative": "The guitar needs tuning before we start.", "topic": "music"}
+{"id": "formal-casual-190", "positive": "He composed the melody in a single evening.", "negative": "He wrote the tune in one evening.", "topic": "music"}
+{"id": "formal-casual-191", "positive": "Our dog requires a walk at least twice a day.", "negative": "Our dog needs a walk at least twice a day.", "topic": "pets"}
+{"id": "formal-casual-192", "positive": "I took the cat to the veterinary surgeon on Tuesday.", "negative": "I took the cat to the vet on Tuesday.", "topic": "pets"}
+{"id": "formal-casual-193", "positive": "Please refrain from feeding the animals.", "negative": "Please don't feed the animals.", "topic": "pets"}
+{"id": "formal-casual-194", "positive": "The rabbit has not eaten since yesterday morning.", "negative": "The rabbit hasn't eaten since yesterday morning.", "topic": "pets"}
+{"id": "formal-casual-195", "positive": "We adopted a puppy from the local rescue centre.", "negative": "We got a puppy from the local rescue centre.", "topic": "pets"}
+{"id": "formal-casual-196", "positive": "My neighbour has kindly offered to look after the fish while we are away.", "negative": "My neighbour's offered to look after the fish while we're away.", "topic": "pets"}
+{"id": "formal-casual-197", "positive": "The parrot is able to imitate a number of household sounds.", "negative": "The parrot can copy loads of sounds from around the house.", "topic": "pets"}
+{"id": "formal-casual-198", "positive": "Dogs must be kept on a lead in the park.", "negative": "Dogs have to be on a lead in the park.", "topic": "pets"}
+{"id": "formal-casual-199", "positive": "The kitten sleeps for most of the day.", "negative": "The kitten sleeps most of the day.", "topic": "pets"}
+{"id": "formal-casual-200", "positive": "I would recommend a high quality diet for an elderly pet.", "negative": "I'd go for good food for an older pet.", "topic": "pets"}
+{"id": "formal-casual-201", "positive": "The parish council will meet in the village hall on Tuesday evening.", "negative": "The parish council's meeting in the village hall on Tuesday evening.", "topic": "community"}
+{"id": "formal-casual-202", "positive": "Volunteers are needed to assist with the summer fete.", "negative": "We need volunteers to help with the summer fete.", "topic": "community"}
+{"id": "formal-casual-203", "positive": "The library has extended its opening hours for the benefit of residents.", "negative": "The library's open longer now, for local people.", "topic": "community"}
+{"id": "formal-casual-204", "positive": "Residents are requested to dispose of litter responsibly.", "negative": "Please bin your litter properly.", "topic": "community"}
+{"id": "formal-casual-205", "positive": "The road will be closed for resurfacing next week.", "negative": "They're closing the road next week to resurface it.", "topic": "community"}
+{"id": "formal-casual-206", "positive": "A collection will be held for the local food bank.", "negative": "We're collecting for the local food bank.", "topic": "community"}
+{"id": "formal-casual-207", "positive": "Anyone wishing to join the walking group should speak to the organiser.", "negative": "If you want to join the walking group, have a word with the organiser.", "topic": "community"}
+{"id": "formal-casual-208", "positive": "The playground was refurbished at the council's expense.", "negative": "The council paid to do up the playground.", "topic": "community"}
+{"id": "formal-casual-209", "positive": "Neighbours are asked to keep noise to a minimum after ten o'clock.", "negative": "Neighbours, please keep the noise down after ten.", "topic": "community"}
+{"id": "formal-casual-210", "positive": "The church hall is available for hire at a modest cost.", "negative": "You can hire the church hall for a small fee.", "topic": "community"}
+{"id": "formal-casual-211", "positive": "I have just finished a most absorbing novel about a lighthouse keeper.", "negative": "I've just finished a really gripping novel about a lighthouse keeper.", "topic": "books"}
+{"id": "formal-casual-212", "positive": "Might I borrow your copy of the book for a few days?", "negative": "Can I borrow your copy of the book for a few days?", "topic": "books"}
+{"id": "formal-casual-213", "positive": "The author spent a decade researching her subject.", "negative": "The author spent ten years researching her subject.", "topic": "books"}
+{"id": "formal-casual-214", "positive": "The library holds a copy of the first edition.", "negative": "The library's got a copy of the first edition.", "topic": "books"}
+{"id": "formal-casual-215", "positive": "Please return the volume by the end of the month.", "negative": "Bring the book back by the end of the month.", "topic": "books"}
+{"id": "formal-casual-216", "positive": "I found the final chapter somewhat disappointing.", "negative": "I thought the last chapter was a bit disappointing.", "topic": "books"}
+{"id": "formal-casual-217", "positive": "The story is set in a small town on the coast.", "negative": "The story's set in a small town on the coast.", "topic": "books"}
+{"id": "formal-casual-218", "positive": "She recommended a biography of a famous explorer.", "negative": "She suggested a biography of a famous explorer.", "topic": "books"}
+{"id": "formal-casual-219", "positive": "The book club will discuss this month's novel on Thursday.", "negative": "The book club's talking about this month's novel on Thursday.", "topic": "books"}
+{"id": "formal-casual-220", "positive": "He read the entire series over the summer holiday.", "negative": "He read the whole series over the summer holidays.", "topic": "books"}

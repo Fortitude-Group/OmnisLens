@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>OmnisLens benchmark: qwen3.5:0.8b on NVIDIA GeForce RTX 3080 Ti</title><style>body{font:15px/1.5 system-ui,sans-serif;max-width:70rem;margin:2rem auto;padding:0 1rem;color:#1b1b1b}table{border-collapse:collapse;width:100%;margin:.5rem 0 1.5rem}th,td{border:1px solid #ccc;padding:.35rem .6rem;text-align:left;vertical-align:top}th{background:#f3f3f3}td.best{font-weight:700;background:#eef7ee}td.missing{color:#8a1f11;background:#fdf1ef}dt{font-weight:700}dd{margin:0 0 .4rem 0;word-break:break-word}code{background:#f3f3f3;padding:0 .2rem}</style></head><body>
+<h1>OmnisLens benchmark: qwen3.5:0.8b on NVIDIA GeForce RTX 3080 Ti</h1>
+<h2>Machine, model and protocol</h2>
+<dl><dt>Run</dt><dd>oil-bench-1797870461</dd><dt>Command line</dt><dd><code>D:\Projects\WebGPU-Inference\target\release\oil.exe bench qwen3.5:0.8b --gpu RTX --depths 0,512,2048 --runs 10 --warmup 3 --trace all --out C:/Temp/claude/s/638460947038/scratchpad/t091_0.8b.json</code></dd><dt>Raw data</dt><dd><a href="t091_0.8b.json">t091_0.8b.json</a></dd><dt>GPU</dt><dd>NVIDIA GeForce RTX 3080 Ti (12288 MB VRAM)</dd><dt>Driver / API</dt><dd>610.47 / Vulkan 1.4.341, CUDA 13.3 (driver)</dd><dt>OS</dt><dd>Microsoft Windows 10 Pro 10.0.19045</dd><dt>CPU / RAM</dt><dd>11th Gen Intel(R) Core(TM) i9-11900K @ 3.50GHz / 64 GB</dd><dt>Power / clocks</dt><dd>AC (no battery), Balanced / sm 1665 MHz at detection (max 2100 MHz); lock state not queried</dd><dt>Model</dt><dd>qwen3.5:0.8b (811843520 bytes, sha256 889ea3b9143cdc32146c7d530ce5f3d452ec18069086f6f4167ce9ae72a9691f, arch qwen35)</dd><dt>Protocol</dt><dd>3 warm-up and 10 measured runs per cell, prompt 512 tokens, generate 128, depths [0, 512, 2048], greedy, interleaved true, speculative off (all engines), tokenisation excluded (all engines), timeout 1200 s</dd><dt>Outlier policy</dt><dd>none removed: every successful run is kept and counted; mean and sd (n-1) are over all of them; timed-out and failed runs are listed under failures</dd></dl>
+<h2>load_ms</h2>
+<p><em>load time (ms): how long the model takes to load before the first prompt; lower is better</em></p>
+<table><thead><tr><th>Engine</th><th>depth 0</th><th>depth 512</th><th>depth 2048</th></tr></thead><tbody>
+<tr><th>omnis-lens 0.1.0 (vulkan), trace off</th><td>1929.4 ± 0.0 (n=10)</td><td>1929.4 ± 0.0 (n=10)</td><td>1929.4 ± 0.0 (n=10)</td></tr>
+<tr><th>omnis-lens 0.1.0 (vulkan), trace idle</th><td>1817.0 ± 0.0 (n=10)</td><td>1817.0 ± 0.0 (n=10)</td><td>1817.0 ± 0.0 (n=10)</td></tr>
+<tr><th>omnis-lens 0.1.0 (vulkan), trace on</th><td class="best">1766.2 ± 0.0 (n=10)</td><td class="best">1766.2 ± 0.0 (n=10)</td><td class="best">1766.2 ± 0.0 (n=10)</td></tr>
+</tbody></table>
+<h2>ttft_ms</h2>
+<p><em>time to first token (ms): how long you wait after sending a prompt before text starts; lower is better</em></p>
+<table><thead><tr><th>Engine</th><th>depth 0</th><th>depth 512</th><th>depth 2048</th></tr></thead><tbody>
+<tr><th>omnis-lens 0.1.0 (vulkan), trace off</th><td>83.3 ± 0.6 (n=10)</td><td>101.1 ± 3.4 (n=10)</td><td>156.4 ± 1.5 (n=10)</td></tr>
+<tr><th>omnis-lens 0.1.0 (vulkan), trace idle</th><td>82.6 ± 0.6 (n=10)</td><td>97.4 ± 0.3 (n=10)</td><td>156.7 ± 1.6 (n=10)</td></tr>
+<tr><th>omnis-lens 0.1.0 (vulkan), trace on</th><td class="best">80.9 ± 0.2 (n=10)</td><td class="best">97.3 ± 0.3 (n=10)</td><td class="best">156.2 ± 1.8 (n=10)</td></tr>
+</tbody></table>
+<h2>prefill_tok_s</h2>
+<p><em>prefill (tok/s): how fast the prompt is read in; higher is better</em></p>
+<table><thead><tr><th>Engine</th><th>depth 0</th><th>depth 512</th><th>depth 2048</th></tr></thead><tbody>
+<tr><th>omnis-lens 0.1.0 (vulkan), trace off</th><td>6148.8 ± 41.8 (n=10)</td><td>5071.3 ± 165.8 (n=10)</td><td>3273.3 ± 31.9 (n=10)</td></tr>
+<tr><th>omnis-lens 0.1.0 (vulkan), trace idle</th><td>6202.3 ± 48.3 (n=10)</td><td>5257.4 ± 16.9 (n=10)</td><td>3267.5 ± 32.6 (n=10)</td></tr>
+<tr><th>omnis-lens 0.1.0 (vulkan), trace on</th><td class="best">6329.4 ± 19.2 (n=10)</td><td class="best">5264.6 ± 13.9 (n=10)</td><td class="best">3279.1 ± 38.0 (n=10)</td></tr>
+</tbody></table>
+<h2>decode_tok_s</h2>
+<p><em>decode (tok/s): how fast text appears once it starts; higher is better</em></p>
+<table><thead><tr><th>Engine</th><th>depth 0</th><th>depth 512</th><th>depth 2048</th></tr></thead><tbody>
+<tr><th>omnis-lens 0.1.0 (vulkan), trace off</th><td>589.9 ± 4.4 (n=10)</td><td>567.1 ± 39.2 (n=10)</td><td class="best">579.3 ± 1.3 (n=10)</td></tr>
+<tr><th>omnis-lens 0.1.0 (vulkan), trace idle</th><td class="best">595.8 ± 1.4 (n=10)</td><td class="best">590.1 ± 1.1 (n=10)</td><td>578.6 ± 1.2 (n=10)</td></tr>
+<tr><th>omnis-lens 0.1.0 (vulkan), trace on</th><td>520.1 ± 0.3 (n=10)</td><td>513.4 ± 0.4 (n=10)</td><td>496.8 ± 1.8 (n=10)</td></tr>
+</tbody></table>
+<h2>Notes</h2>
+<ul><li>Each cell is mean ± sd (n = number of runs kept). A bold cell is the best in its column; the other engines' cells are shown whether or not they win.</li></ul>
+</body></html>

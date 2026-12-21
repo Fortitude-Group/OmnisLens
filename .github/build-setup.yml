@@ -1,0 +1,17 @@
+# Steps dist runs on every build machine before `cargo build` (T096).
+# The server embeds the visualiser with rust-embed, so it must exist first:
+# `pnpm build:visualiser` writes crates/omnis-lens-server/assets/.
+- name: Install pnpm
+  uses: pnpm/action-setup@v4
+- name: Install Node
+  uses: actions/setup-node@v4
+  with:
+    node-version: 22
+    cache: pnpm
+- name: Install web dependencies
+  run: pnpm install --frozen-lockfile
+- name: Build the visualiser
+  run: pnpm build:visualiser
+- name: Check the visualiser was written
+  shell: bash
+  run: test -f crates/omnis-lens-server/assets/index.html

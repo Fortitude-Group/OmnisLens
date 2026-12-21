@@ -1,0 +1,177 @@
+{
+ "system_user": {
+  "messages": [
+   {
+    "role": "system",
+    "content": "You are a helpful assistant."
+   },
+   {
+    "role": "user",
+    "content": "What is the capital of France?"
+   }
+  ],
+  "add_generation_prompt": true
+ },
+ "system_user_thinking_on": {
+  "messages": [
+   {
+    "role": "system",
+    "content": "You are a helpful assistant."
+   },
+   {
+    "role": "user",
+    "content": "What is the capital of France?"
+   }
+  ],
+  "add_generation_prompt": true,
+  "enable_thinking": true
+ },
+ "system_user_thinking_off": {
+  "messages": [
+   {
+    "role": "system",
+    "content": "You are a helpful assistant."
+   },
+   {
+    "role": "user",
+    "content": "What is the capital of France?"
+   }
+  ],
+  "add_generation_prompt": true,
+  "enable_thinking": false
+ },
+ "user_only_no_generation_prompt": {
+  "messages": [
+   {
+    "role": "user",
+    "content": "What is the capital of France?"
+   }
+  ],
+  "add_generation_prompt": false
+ },
+ "multi_turn": {
+  "messages": [
+   {
+    "role": "system",
+    "content": "You are a helpful assistant."
+   },
+   {
+    "role": "user",
+    "content": "What is the capital of France?"
+   },
+   {
+    "role": "assistant",
+    "content": "<think>\nEasy one.\n</think>\n\nParis."
+   },
+   {
+    "role": "user",
+    "content": "And of Germany?  "
+   }
+  ],
+  "add_generation_prompt": true,
+  "enable_thinking": false
+ },
+ "multi_turn_thinking_on": {
+  "messages": [
+   {
+    "role": "user",
+    "content": "What is the capital of France?"
+   },
+   {
+    "role": "assistant",
+    "content": "Paris."
+   },
+   {
+    "role": "user",
+    "content": "And of Germany?"
+   }
+  ],
+  "add_generation_prompt": true,
+  "enable_thinking": true
+ },
+ "assistant_reasoning_last": {
+  "messages": [
+   {
+    "role": "system",
+    "content": "You are a helpful assistant."
+   },
+   {
+    "role": "user",
+    "content": "What is the capital of France?"
+   },
+   {
+    "role": "assistant",
+    "content": "\n\nParis.",
+    "reasoning_content": "\nThe capital is Paris.\n"
+   }
+  ],
+  "add_generation_prompt": false
+ },
+ "unicode_content": {
+  "messages": [
+   {
+    "role": "user",
+    "content": "  Héllo 😀 中文 \"quotes\" <tags> & \\ backslash\n"
+   }
+  ],
+  "add_generation_prompt": true,
+  "enable_thinking": false
+ },
+ "tools": {
+  "messages": [
+   {
+    "role": "system",
+    "content": "You are a helpful assistant."
+   },
+   {
+    "role": "user",
+    "content": "Weather in London?"
+   },
+   {
+    "role": "assistant",
+    "content": "",
+    "tool_calls": [
+     {
+      "function": {
+       "arguments": {
+        "city": "London",
+        "days": 2,
+        "units": [
+         "C"
+        ]
+       },
+       "name": "get_weather"
+      }
+     }
+    ]
+   },
+   {
+    "role": "tool",
+    "content": "{\"temp\": 12}"
+   }
+  ],
+  "add_generation_prompt": true,
+  "enable_thinking": false,
+  "tools": [
+   {
+    "function": {
+     "description": "Current weather for a city.",
+     "name": "get_weather",
+     "parameters": {
+      "properties": {
+       "city": {
+        "description": "City name",
+        "type": "string"
+       }
+      },
+      "required": [
+       "city"
+      ],
+      "type": "object"
+     }
+    },
+    "type": "function"
+   }
+  ]
+ }
+}

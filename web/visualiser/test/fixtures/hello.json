@@ -1,0 +1,68 @@
+{
+  "type": "hello",
+  "protocol": "1.0.0",
+  "model": {
+    "id": "fake-hybrid-0.8b",
+    "arch": "qwen3_5",
+    "n_layers": 24,
+    "layer_kinds": [
+      "linear_attention",
+      "linear_attention",
+      "linear_attention",
+      "full_attention",
+      "linear_attention",
+      "linear_attention",
+      "linear_attention",
+      "full_attention",
+      "linear_attention",
+      "linear_attention",
+      "linear_attention",
+      "full_attention",
+      "linear_attention",
+      "linear_attention",
+      "linear_attention",
+      "full_attention",
+      "linear_attention",
+      "linear_attention",
+      "linear_attention",
+      "full_attention",
+      "linear_attention",
+      "linear_attention",
+      "linear_attention",
+      "full_attention"
+    ],
+    "n_heads": 8,
+    "n_kv_heads": 2,
+    "n_v_heads": 16,
+    "hidden": 1024,
+    "vocab": 248320
+  },
+  "device": {
+    "name": "Fake GPU",
+    "backend": "fake"
+  },
+  "steering_controls": [
+    {
+      "id": "brevity",
+      "name": "Brevity",
+      "description": "Pushes answers shorter (positive) or longer (negative).",
+      "layer": 12,
+      "range": [
+        -4.0,
+        4.0
+      ],
+      "strength": 0.0
+    },
+    {
+      "id": "formality",
+      "name": "Formality",
+      "description": "Moves the register between casual and formal.",
+      "layer": 16,
+      "range": [
+        -2.0,
+        2.0
+      ],
+      "strength": 0.0
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+[package]
+name = "omnis-lens"
+description = "OmnisLens (Omnis Inference Lens): runs GGUF models on any GPU and shows you the model's internals live."
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+authors.workspace = true
+repository.workspace = true
+homepage.workspace = true
+readme = "../../README.md"
+keywords = ["llm", "inference", "webgpu", "gguf", "interpretability"]
+categories = ["command-line-utilities", "science"]
+
+[[bin]]
+name = "oil"
+path = "src/main.rs"
+
+[dependencies]
+omnis-lens-core.workspace = true
+omnis-lens-server.workspace = true
+omnis-lens-bench.workspace = true
+clap.workspace = true
+tokio.workspace = true
+axum.workspace = true
+futures.workspace = true
+rustyline.workspace = true
+hf-hub.workspace = true
+sha2.workspace = true
+serde_json.workspace = true
+anyhow.workspace = true
+tracing.workspace = true
+tracing-subscriber.workspace = true
+
+[dev-dependencies]
+half.workspace = true
+assert_cmd.workspace = true
+tempfile.workspace = true
+
+[lints]
+workspace = true
+
+[package.metadata.wix]
+upgrade-guid = "BF156FE1-B243-44FA-8A3E-A50C255F5677"
+path-guid = "E447A3ED-8DD8-4A78-BD03-21FBDC19C8BE"
+license = false
+eula = false

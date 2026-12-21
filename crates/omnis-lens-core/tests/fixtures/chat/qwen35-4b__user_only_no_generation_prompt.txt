@@ -1,0 +1,2 @@
+<|im_start|>user
+What is the capital of France?<|im_end|>

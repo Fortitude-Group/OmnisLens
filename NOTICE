@@ -1,0 +1,16 @@
+OmnisLens (Omnis Inference Lens)
+Copyright (c) 2026 Fortitude Omnis Group Ltd, registered in England and Wales (16862154).
+
+This product includes work derived from, or informed by, the following projects:
+
+llama.cpp / ggml (MIT License, Copyright (c) 2023-2026 The ggml authors)
+  https://github.com/ggml-org/llama.cpp
+  GGUF format, quantisation block layouts (ggml-common.h), and the structure of the
+  WebGPU gated_delta_net and ssm_conv shaders.
+
+three.js (MIT License, Copyright (c) 2010-2026 three.js authors)
+  https://github.com/mrdoob/three.js
+  Used by the visualiser.
+
+Model weights are not distributed with this software. Qwen3.5 and Qwen2.5 weights are
+published by the Qwen team under the Apache License 2.0.

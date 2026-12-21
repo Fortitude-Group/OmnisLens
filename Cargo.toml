@@ -1,0 +1,76 @@
+[workspace]
+resolver = "3"
+members = [
+    "crates/omnis-lens-core",
+    "crates/omnis-lens-server",
+    "crates/omnis-lens-bench",
+    "crates/omnis-lens",
+]
+
+[workspace.package]
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.87"
+license = "MIT"
+authors = ["Fortitude Omnis Group Ltd <contact@fortitude-omnis.group>"]
+repository = "https://github.com/Fortitude-Group/OmnisLens"
+homepage = "https://fortitude-omnis.group"
+
+# Every dependency is pinned exactly (Constitution II, "consumers MUST pin").
+[workspace.dependencies]
+omnis-lens-core = { path = "crates/omnis-lens-core", version = "=0.1.0" }
+omnis-lens-server = { path = "crates/omnis-lens-server", version = "=0.1.0" }
+omnis-lens-bench = { path = "crates/omnis-lens-bench", version = "=0.1.0" }
+
+wgpu = "=31.0.1"
+pollster = "=1.0.3"
+bytemuck = { version = "=1.25.2", features = ["derive"] }
+half = { version = "=2.7.1", features = ["bytemuck"] }
+memmap2 = "=0.9.12"
+minijinja = { version = "=3.1.0", features = ["json", "builtins", "loop_controls", "serde", "preserve_order", "fuel"] }
+fancy-regex = "=0.21.0"
+unicode-normalization = "=0.1.26"
+safetensors = "=0.8.0"
+serde = { version = "=1.0.230", features = ["derive"] }
+serde_json = "=1.0.157"
+thiserror = "=2.0.21"
+anyhow = "=1.0.105"
+tracing = "=0.1.45"
+tracing-subscriber = { version = "=0.3.24", features = ["env-filter", "json"] }
+futures = "=0.3.34"
+sha2 = "=0.11.3"
+
+axum = { version = "=0.8.9", features = ["ws"] }
+tokio = { version = "=1.54.2", features = ["full"] }
+tower-http = { version = "=0.7.1", features = ["cors"] }
+tokio-tungstenite = "=0.30.0"
+rust-embed = "=8.14.0"
+
+clap = { version = "=4.6.10", features = ["derive"] }
+rustyline = "=19.0.0"
+hf-hub = "=1.0.0"
+reqwest = { version = "=0.13.5", default-features = false, features = ["rustls", "blocking", "json"] }
+zip = "=9.9.0"
+
+wasm-bindgen = "=0.2.130"
+
+assert_cmd = "=2.2.2"
+tempfile = "=3.27.0"
+
+[workspace.lints.rust]
+unsafe_op_in_unsafe_fn = "deny"
+
+[workspace.lints.clippy]
+dbg_macro = "warn"
+todo = "warn"
+
+[profile.release]
+lto = "thin"
+codegen-units = 1
+
+[profile.dist]
+inherits = "release"
+lto = "thin"
+
+[profile.dev.package."*"]
+opt-level = 2

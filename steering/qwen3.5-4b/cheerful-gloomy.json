@@ -1,0 +1,22 @@
+{
+  "schema": "omnis-lens/steering@1.0.0",
+  "id": "cheerful-gloomy",
+  "name": "Cheerful ↔ gloomy",
+  "description": "Positive pushes replies towards cheerful; negative towards gloomy.",
+  "layer": 20,
+  "range": [
+    -11.0,
+    11.0
+  ],
+  "recommended": 5.5,
+  "model": {
+    "arch": "qwen35",
+    "hidden": 2560,
+    "n_layers": 32,
+    "fingerprint": "sha256:ff8f536817118bec384a6465050d7bddc9442d122eab253f40a53704407b2516"
+  },
+  "method": "CAA mean difference over token-averaged residuals",
+  "pairs_file": "pairs/cheerful-gloomy.jsonl",
+  "pairs": 220,
+  "created_by": "oil steer compute 0.1.0"
+}

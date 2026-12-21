@@ -1,0 +1,26 @@
+[package]
+name = "omnis-lens-bench"
+description = "OmnisLens reproducible benchmark harness against llama.cpp and transformers.js."
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+authors.workspace = true
+repository.workspace = true
+
+[dependencies]
+omnis-lens-core.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+thiserror.workspace = true
+anyhow.workspace = true
+tracing.workspace = true
+sha2.workspace = true
+reqwest.workspace = true
+zip.workspace = true
+wgpu.workspace = true
+pollster.workspace = true
+bytemuck.workspace = true
+
+[lints]
+workspace = true

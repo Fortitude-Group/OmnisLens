@@ -1,0 +1,147 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>OmnisLens glass box</title>
+    <link rel="icon" href="./fortitude-logo.png" />
+  </head>
+  <body>
+    <canvas id="scene" aria-label="Attention ribbon. Click a token to inspect it."></canvas>
+
+    <div id="overlay" class="overlay">
+      <header class="masthead">
+        <div class="brand">
+          <img src="./fortitude-logo.png" alt="" />
+          <div class="wm">
+            <div class="name">Omnis<b>Lens</b></div>
+            <div class="tagline">the glass box</div>
+          </div>
+        </div>
+        <div id="conn" class="conn" data-state="connecting" role="status">
+          <span class="led"></span><span id="conn-text">connecting</span>
+        </div>
+        <p id="model-line" class="model-line"></p>
+      </header>
+
+      <section id="panel" class="atn-panel" hidden>
+        <div class="atn-panel-head">
+          <span id="panel-token" class="atn-panel-token"></span>
+          <span id="panel-kind" class="atn-panel-kind"></span>
+        </div>
+        <div id="panel-sub" class="atn-panel-sub"></div>
+        <ul id="panel-list" class="atn-panel-list"></ul>
+        <div class="atn-panel-hint">click empty space to deselect</div>
+      </section>
+
+      <section id="controls" class="atn-controls">
+        <div class="atn-controls-head-slot"></div>
+        <div class="prompts" id="chips"></div>
+        <div class="sysblock">
+          <label class="syscheck syshead">
+            <input type="checkbox" id="usesys" />
+            <span class="syslabel">System prompt (both)</span>
+          </label>
+          <textarea id="system" class="system" rows="2" spellcheck="false" disabled placeholder="Leave off to use the model's own default"></textarea>
+        </div>
+        <div class="atn-layer">
+          <label for="layer">follow layer <span id="layerval">-</span></label>
+          <input id="layer" type="range" min="0" max="0" value="0" />
+          <span class="atn-hint">full-attention layers only</span>
+        </div>
+        <label class="syscheck steermode">
+          <input type="checkbox" id="steer" />
+          <span class="syslabel">Which words mattered</span>
+          <span class="atn-hint">remove each word in turn and see what the answer leaned on</span>
+        </label>
+        <div id="legend" class="atn-legend" hidden></div>
+        <div class="dual">
+          <div class="ppanel">
+            <label class="pshow"><input type="checkbox" id="showA" checked /><span class="pdot pdot-a"></span> A shown</label>
+            <textarea id="promptA" rows="2" spellcheck="false" placeholder="Prompt A"></textarea>
+            <button id="goA" class="go" disabled>Generate A</button>
+          </div>
+          <div class="ppanel">
+            <label class="pshow"><input type="checkbox" id="showB" checked /><span class="pdot pdot-b"></span> B shown</label>
+            <textarea id="promptB" rows="2" spellcheck="false" placeholder="Prompt B"></textarea>
+            <button id="goB" class="go" disabled>Generate B</button>
+          </div>
+        </div>
+        <button id="clear" class="go ghost clearboth">Clear both</button>
+      </section>
+
+      <div class="rightcol">
+        <aside class="inspector" aria-label="Model internals">
+          <div class="tabs" role="tablist" id="tabs">
+            <button role="tab" id="tab-memory" aria-controls="pane-memory" aria-selected="true">Memory</button>
+            <button role="tab" id="tab-lens" aria-controls="pane-lens" aria-selected="false">Lens</button>
+            <button role="tab" id="tab-steering" aria-controls="pane-steering" aria-selected="false">Steering</button>
+            <button role="tab" id="tab-view" aria-controls="pane-view" aria-selected="false">View</button>
+          </div>
+          <div id="pane-memory" role="tabpanel" aria-labelledby="tab-memory"></div>
+          <div id="pane-lens" role="tabpanel" aria-labelledby="tab-lens" hidden></div>
+          <div id="pane-steering" role="tabpanel" aria-labelledby="tab-steering" hidden></div>
+          <div id="pane-view" role="tabpanel" aria-labelledby="tab-view" hidden>
+            <section id="renderpanel" class="renderpanel">
+              <label class="rp-row" title="Turn the glow down when tokens crowd together">
+                <span>glow</span>
+                <input id="bloom" type="range" min="0" max="0.8" step="0.02" value="0.5" />
+              </label>
+              <label class="rp-row" title="Spread the tokens apart so their labels stop overlapping">
+                <span>spacing</span>
+                <input id="spread" type="range" min="0.5" max="3" step="0.05" value="1" />
+              </label>
+              <label class="rp-row" title="Widen the corkscrew so the tokens are not so tightly wound">
+                <span>radius</span>
+                <input id="spiral" type="range" min="1" max="3" step="0.1" value="1" />
+              </label>
+              <label class="rp-row" title="How fast the idle view spins. Lowest is the calm default">
+                <span>spin</span>
+                <input id="spinspeed" type="range" min="0.22" max="2.6" step="0.02" value="0.22" />
+              </label>
+              <label class="rp-row" title="Sparkles that stream from a token by how much attention it gets">
+                <span>effect</span>
+                <select id="effect">
+                  <option value="off">off</option>
+                  <option value="embers">embers</option>
+                  <option value="flow">flow</option>
+                  <option value="pulse">pulse</option>
+                </select>
+              </label>
+              <div class="rp-buttons">
+                <button id="reset" class="viewreset" title="Re-center and reset the zoom">Reset view</button>
+                <button id="spin" class="viewreset" title="Restart the idle rotation, keeping your zoom and spacing">Resume spin</button>
+              </div>
+              <div id="fps" class="rp-fps">&mdash;</div>
+              <div id="dropped" class="rp-fps" hidden></div>
+            </section>
+          </div>
+        </aside>
+
+        <div class="atn-answers">
+          <div id="verdict" class="atn-verdict" hidden></div>
+          <output id="answerA" class="atn-answer atn-answer-a" aria-live="polite" hidden>
+            <div class="atn-answer-head">
+              <span class="atn-answer-tag">A <i id="tagA"></i></span>
+              <span id="countA" class="atn-answer-count"></span>
+            </div>
+            <span id="answerTextA" class="atn-answer-text"></span>
+            <div id="steerA" class="atn-steer"></div>
+          </output>
+          <output id="answerB" class="atn-answer atn-answer-b" aria-live="polite" hidden>
+            <div class="atn-answer-head">
+              <span class="atn-answer-tag">B <i id="tagB"></i></span>
+              <span id="countB" class="atn-answer-count"></span>
+            </div>
+            <span id="answerTextB" class="atn-answer-text"></span>
+            <div id="steerB" class="atn-steer"></div>
+          </output>
+        </div>
+      </div>
+
+      <footer id="credit" class="credit"></footer>
+    </div>
+
+    <script type="module" src="./src/main.ts"></script>
+  </body>
+</html>

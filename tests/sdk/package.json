@@ -1,0 +1,9 @@
+{
+  "name": "omnis-lens-sdk-contract",
+  "private": true,
+  "type": "module",
+  "description": "Contract tests: the official openai JS SDK against the OmnisLens server (mock engine).",
+  "dependencies": {
+    "openai": "7.77.0"
+  }
+}

@@ -1,0 +1,62 @@
+# Tokeniser parity corpus. One sample per line; lines starting with # and blank lines are skipped.
+# Escapes inside a sample: \n \r \t \\ and \u{XXXX} (a Unicode scalar in hex).
+# scripts/fixtures/make-tokenizer-fixtures.ps1 turns each sample into llama.cpp token ids.
+Hello world
+The quick brown fox jumps over the lazy dog.
+Hello, World! How's it going? I'm fine, you'll see; they'd've said "yes".
+IT'S DONE, WE'RE HERE AND WE'VE GOT IT. Don'T Panic.
+A sentence with  two spaces and   three spaces before words.
+Trailing spaces at the end\u{20}\u{20}\u{20}
+\u{20}\u{20}\u{20}\u{20}Leading spaces then text
+\tTabbed\tline\twith\ttabs\t
+Line one\nLine two\n\nLine four after a blank line
+Windows\r\nline\r\nendings\r\n
+Old Mac\rline\rendings
+Mixed\n\r\n\r\n  \n\t\nnewlines and whitespace   \n
+\n\n\n
+\u{20}
+\u{20}\u{20}\u{20}\u{20}\u{20}\u{20}\u{20}\u{20}\u{20}\u{20}\u{20}\u{20}\u{20}\u{20}\u{20}\u{20}
+fn main() {\n    let x: Vec<u32> = (0..10).map(|i| i * 2).collect();\n    println!("{:?}", x);\n}
+def add(a, b):\n    """Return a + b."""\n    return a + b  # comment
+<div class="row"><span id='x'>&nbsp;</span></div>
+SELECT id, name FROM users WHERE created_at >= '2026-01-01' ORDER BY id DESC;
+const re = /^[a-z0-9_\\-]+$/i; // regex with backslash
+if (a != b && c <= d || e >= f) { return -1; } else { x += 2; }
+https://example.com/path/to/page?query=1&other=two#fragment
+user.name+tag@example.co.uk
+1234567890
+3.14159265358979 and -42 and +7 and 1e-10
+The year 2026 had 365 days, 52 weeks and 8760 hours.
+Phone: +44 (0)20 7946 0958
+$1,234,567.89 £99.99 €10 ¥500
+1st 2nd 3rd 4th 100th
+Emoji: 😀😃😄😁 👍🏽 👨‍👩‍👧‍👦 🇬🇧 ❤️ 🔥🔥🔥
+I love 🦀 Rust and 🐍 Python!
+中文测试：今天天气很好，我们去公园散步吧。
+日本語のテキストです。ひらがな、カタカナ、漢字。
+한국어 문장도 포함합니다.
+مرحبا بالعالم، هذا نص عربي.
+שלום עולם
+Привет, мир! Это русский текст.
+Ελληνικά: Καλημέρα κόσμε
+हिन्दी में एक वाक्य है।
+ภาษาไทยไม่มีช่องว่างระหว่างคำ
+Tiếng Việt có nhiều dấu thanh: ạ ả ã ấ ầ ẩ ẫ ậ
+Café naïve résumé coöperate façade
+Decomposed: e\u{301} a\u{308} o\u{302} n\u{303}
+Zalgo: Z\u{351}\u{36b}\u{343}a\u{30f}\u{33c}l\u{352}\u{315}g\u{334}o\u{35e}
+Standalone marks: \u{301}\u{302} after space \u{20}\u{300}x
+Zero-width: a\u{200b}b\u{200c}c\u{200d}d\u{feff}e
+Non-breaking\u{a0}space and\u{2003}em space and\u{3000}ideographic space
+Math: ∑ᵢ xᵢ² ≤ ∞, ∀x ∈ ℝ, √2 ≈ 1.414
+Arrows → ← ↔ ⇒ and box ┌─┐ └─┘
+Punctuation run !!!??? ... --- *** ### @@@
+"Smart quotes" ‘single’ — em dash – en dash … ellipsis
+Mixed 中文English混合text123数字
+x'll y's z're 'tis 'twas
+CamelCaseIdentifier snake_case_identifier kebab-case-identifier SCREAMING_CASE
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+0000000000000000000000000000000000000000
+abcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabc
+<think>This looks like a tag but is plain text</think>
+<|im_start|>user is not special when special parsing is off<|im_end|>

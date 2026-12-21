@@ -1,0 +1,14 @@
+# Offline weight-conversion pipeline (scripts/convert.py, upload_weights.py).
+# The quantiser needs only numpy (no torch, no the `safetensors` package --
+# convert.py hand-parses the safetensors container itself). Verified against
+# Python 3.14.7: numpy, huggingface_hub and pytest all install cleanly with
+# current wheels; versions below are floors, not exact pins, since 2.2.1/
+# 0.27.0/8.3.4 predate 3.14 wheel availability and failed to resolve.
+numpy>=2.5.0
+huggingface_hub>=1.0.0   # used only by scripts/upload_weights.py (T009)
+pytest>=8.4.0
+
+# onnxruntime is for a later task (T028, gen_reference_logits.py) -- also
+# verified to install on Python 3.14.7 (1.29.0), listed here for that task,
+# not required by convert.py/upload_weights.py or tests/convert/.
+onnxruntime>=1.29.0

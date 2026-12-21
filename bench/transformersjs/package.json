@@ -1,0 +1,12 @@
+{
+  "name": "omnis-lens-bench-transformersjs",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "transformers.js runner for the OmnisLens benchmark harness: Chrome + WebGPU, driven over stdin/stdout by crates/omnis-lens-bench/src/transformersjs.rs",
+  "scripts": { "start": "node run.mjs" },
+  "dependencies": {
+    "@huggingface/transformers": "4.3.2",
+    "playwright": "1.62.1"
+  }
+}

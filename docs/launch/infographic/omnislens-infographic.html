@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<title>OmnisLens: faster than llama.cpp CUDA, and you can watch it think</title>
+<style>
+:root{--bg:#0a0c10;--panel:#11151d;--line:#232936;--text:#e6e9ef;--muted:#8b93a4;--accent:#4ade80;--teal:#2dd4bf;
+--display:Bahnschrift,"DIN Alternate","Segoe UI Variable Display","Segoe UI",system-ui,sans-serif;
+--sans:"Segoe UI",system-ui,-apple-system,Roboto,sans-serif;--mono:"Cascadia Code",Consolas,monospace}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--bg);color:var(--text);font:20px/1.5 var(--sans);width:1200px}
+.wrap{padding:72px 80px 56px}
+.brand{display:flex;align-items:center;gap:14px;font:600 20px var(--display);letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
+.brand img{width:40px;height:40px}
+.hero{position:relative;margin:36px -80px 0;padding:0 80px 40px;overflow:hidden}
+.hero .art{position:absolute;right:-60px;top:-30px;width:820px;opacity:.55;mix-blend-mode:screen;
+ mask-image:linear-gradient(90deg,transparent,#000 35%);-webkit-mask-image:linear-gradient(90deg,transparent,#000 35%)}
+h1{position:relative;font:700 74px/1.02 var(--display);letter-spacing:-.01em;max-width:780px}
+h1 em{font-style:normal;color:var(--accent);text-shadow:0 0 28px rgba(74,222,128,.45)}
+.sub{position:relative;margin-top:22px;font-size:24px;color:#c6ccd8;max-width:720px}
+.big{display:grid;grid-template-columns:1fr 1fr;gap:28px;margin-top:44px}
+.stat{position:relative;background:linear-gradient(160deg,#0f1b14,#0d1117 60%);border:1px solid #1f3a2a;border-radius:20px;padding:30px 34px}
+.stat .n{font:700 128px/1 var(--display);color:var(--accent);text-shadow:0 0 40px rgba(74,222,128,.35);letter-spacing:-.03em}
+.stat .n small{font-size:56px}
+.stat .l{margin-top:10px;font-size:22px;color:var(--text)}
+.stat .d{margin-top:6px;font-size:17px;color:var(--muted)}
+section{margin-top:64px}
+h2{font:700 42px/1.1 var(--display);margin-bottom:10px}
+h2 .k{color:var(--accent)}
+.kicker{font:600 16px var(--display);letter-spacing:.18em;text-transform:uppercase;color:var(--teal);margin-bottom:10px}
+p.lead{color:#c6ccd8;font-size:21px;max-width:960px;margin-bottom:18px}
+.panel{background:var(--panel);border:1px solid var(--line);border-radius:20px;padding:26px 30px 18px}
+.panel h3{font:600 22px var(--display);margin-bottom:4px}
+.panel .cap{color:var(--muted);font-size:16px;margin-bottom:6px}
+.chart{width:100%;height:auto;display:block}
+.chart .grid{stroke:#1a1f2a;stroke-width:1} .chart .axis{stroke:#3a4356;stroke-width:1.5}
+.chart text{font-family:var(--sans);fill:#c6ccd8;text-anchor:middle}
+.chart .val{font:600 22px var(--display);fill:#c6ccd8} .chart .val.win{fill:#fff}
+.chart .who{font-size:15px;fill:var(--muted)} .chart .depth{font-size:17px;fill:#c6ccd8}
+.chart .lead{font:700 19px var(--display);fill:var(--accent)} .chart .tick{font-size:14px;fill:var(--muted);text-anchor:end}
+.chart .end{font:600 17px var(--display);fill:var(--muted);text-anchor:start} .chart .end.ours{fill:var(--accent)}
+.chart .glow{filter:drop-shadow(0 0 10px rgba(27,182,83,.55))} .chart .glowline{filter:drop-shadow(0 0 8px rgba(27,182,83,.7))}
+.three{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:22px}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:24px 26px}
+.card .n{font:700 54px/1 var(--display);color:var(--accent)} .card .n.t{color:var(--teal)}
+.card .l{margin-top:10px;font-size:18px} .card .d{margin-top:8px;font-size:15px;color:var(--muted)}
+table.cmp{width:100%;border-collapse:separate;border-spacing:0;font-size:17px;margin-top:8px}
+.cmp th,.cmp td{padding:13px 12px;border-bottom:1px solid var(--line);text-align:center;vertical-align:middle}
+.cmp thead th{font:600 17px var(--display);color:var(--muted);border-bottom:1px solid #3a4356}
+.cmp thead th.us{color:var(--accent)} .cmp tbody th{text-align:left;font-weight:400;width:40%;color:#d5dae4}
+.cmp td:nth-child(2){background:rgba(27,182,83,.08)} .cmp td{color:var(--muted);font-size:15px}
+.yes{color:var(--accent);font-size:24px;font-weight:700} .no{color:#4b5567;font-size:22px}
+.glass{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin-top:18px}
+.glass .card h4{font:600 21px var(--display);color:var(--teal);margin-bottom:8px} .glass .card p{font-size:16px;color:#c6ccd8}
+.honest{display:grid;grid-template-columns:1fr 1fr;gap:22px}
+.honest ul{list-style:none} .honest li{padding:8px 0;border-bottom:1px solid var(--line);font-size:17px;color:#c6ccd8}
+.honest li b{color:var(--text)}
+.cmd{font:18px var(--mono);background:#06080c;border:1px solid var(--line);border-radius:12px;padding:16px 20px;color:var(--accent);margin-top:12px}
+.foot{margin-top:56px;padding-top:26px;border-top:1px solid var(--line);display:flex;justify-content:space-between;align-items:flex-end;gap:30px}
+.foot .repo{font:700 30px var(--display)} .foot .repo span{color:var(--accent)}
+.foot small{display:block;color:var(--muted);font-size:14px;line-height:1.5;max-width:640px}
+</style></head><body><div class="wrap">
+
+<div class="brand"><img src="../../../web/visualiser/public/fortitude-logo.png" alt="">OmnisLens · by Fortitude Omnis Group</div>
+
+<div class="hero">
+<img class="art" src="../../article-images/ocean-turntable.gif" alt="">
+<h1>Faster than llama.cpp on CUDA. <em>On Vulkan.</em> And you can watch it think.</h1>
+<p class="sub">OmnisLens is an open-source local LLM engine with a window in the side. Same GGUF file, same GPU, same settings. It's quicker, and it shows you what the model is doing while it does it.</p>
+<div class="big">
+ <div class="stat"><div class="n">+17.3<small>%</small></div>
+  <div class="l">decode speed over llama.cpp CUDA, Qwen3.5 4B</div>
+  <div class="d">224.3 vs 191.3 tokens a second · RTX 3080 Ti · llama.cpp b13533, the newest build on the day</div></div>
+ <div class="stat"><div class="n">+23.6<small>%</small></div>
+  <div class="l">decode speed over llama.cpp CUDA, Qwen3.5 0.8B</div>
+  <div class="d">604.0 vs 488.8 tokens a second · same machine, same run</div></div>
+</div>
+</div>
+
+<section>
+<div class="kicker">Every depth, every run</div>
+<h2>Ahead at <span class="k">every context length</span> we measured</h2>
+<p class="lead">Ten timed runs per cell after three warm-ups. The ranges never overlap. These aren't best-of-ten numbers: they're the mean of all ten.</p>
+<div class="panel"><h3>Qwen3.5 4B (Q4_K_M), decode tokens a second</h3>
+<div class="cap">higher is better · OmnisLens 0.1.0 on Vulkan vs llama.cpp b13533 on CUDA 12.4, <code>-ngl 99 -fa 1</code></div>
+<svg viewBox="0 0 1000 300" class="chart" role="img" aria-label="decode tokens a second"><line x1="30" x2="1000" y1="230.0" y2="230.0" class="grid"/><line x1="30" x2="1000" y1="193.2" y2="193.2" class="grid"/><line x1="30" x2="1000" y1="156.4" y2="156.4" class="grid"/><line x1="30" x2="1000" y1="119.6" y2="119.6" class="grid"/><line x1="30" x2="1000" y1="82.8" y2="82.8" class="grid"/><path d="M67.66666666666666,230 V69.7 Q67.66666666666666,65.7 71.66666666666666,65.7 H183.66666666666666 Q187.66666666666666,65.7 187.66666666666666,69.7 V230 Z" fill="#1bb653" class="glow"/><text x="127.66666666666666" y="55.7" class="val win">224.3</text><text x="127.66666666666666" y="252" class="who">OmnisLens</text><path d="M195.66666666666666,230 V93.9 Q195.66666666666666,89.9 199.66666666666666,89.9 H311.66666666666663 Q315.66666666666663,89.9 315.66666666666663,93.9 V230 Z" fill="#4b5567"/><text x="255.66666666666666" y="79.9" class="val">191.3</text><text x="255.66666666666666" y="252" class="who">llama.cpp CUDA</text><text x="191.66666666666666" y="280" class="depth">0 tokens of context · <tspan class="lead">+17.3%</tspan></text><path d="M391.0,230 V73.1 Q391.0,69.1 395.0,69.1 H507.0 Q511.0,69.1 511.0,73.1 V230 Z" fill="#1bb653" class="glow"/><text x="451.0" y="59.1" class="val win">219.6</text><text x="451.0" y="252" class="who">OmnisLens</text><path d="M519.0,230 V92.8 Q519.0,88.8 523.0,88.8 H635.0 Q639.0,88.8 639.0,92.8 V230 Z" fill="#4b5567"/><text x="579.0" y="78.8" class="val">192.8</text><text x="579.0" y="252" class="who">llama.cpp CUDA</text><text x="515.0" y="280" class="depth">512 tokens of context · <tspan class="lead">+13.9%</tspan></text><path d="M714.3333333333333,230 V75.7 Q714.3333333333333,71.7 718.3333333333333,71.7 H830.3333333333333 Q834.3333333333333,71.7 834.3333333333333,75.7 V230 Z" fill="#1bb653" class="glow"/><text x="774.3333333333333" y="61.7" class="val win">216.1</text><text x="774.3333333333333" y="252" class="who">OmnisLens</text><path d="M842.3333333333333,230 V94.8 Q842.3333333333333,90.8 846.3333333333333,90.8 H958.3333333333333 Q962.3333333333333,90.8 962.3333333333333,94.8 V230 Z" fill="#4b5567"/><text x="902.3333333333333" y="80.8" class="val">190.1</text><text x="902.3333333333333" y="252" class="who">llama.cpp CUDA</text><text x="838.3333333333333" y="280" class="depth">2,048 tokens of context · <tspan class="lead">+13.7%</tspan></text><line x1="30" x2="1000" y1="230" y2="230" class="axis"/></svg></div>
+<div class="panel" style="margin-top:22px"><h3>Qwen3.5 0.8B (Q8_0), decode tokens a second</h3>
+<div class="cap">higher is better · same machine, same run</div>
+<svg viewBox="0 0 1000 300" class="chart" role="img" aria-label="decode tokens a second"><line x1="30" x2="1000" y1="230.0" y2="230.0" class="grid"/><line x1="30" x2="1000" y1="193.2" y2="193.2" class="grid"/><line x1="30" x2="1000" y1="156.4" y2="156.4" class="grid"/><line x1="30" x2="1000" y1="119.6" y2="119.6" class="grid"/><line x1="30" x2="1000" y1="82.8" y2="82.8" class="grid"/><path d="M67.66666666666666,230 V69.7 Q67.66666666666666,65.7 71.66666666666666,65.7 H183.66666666666666 Q187.66666666666666,65.7 187.66666666666666,69.7 V230 Z" fill="#1bb653" class="glow"/><text x="127.66666666666666" y="55.7" class="val win">604.0</text><text x="127.66666666666666" y="252" class="who">OmnisLens</text><path d="M195.66666666666666,230 V101.0 Q195.66666666666666,97.0 199.66666666666666,97.0 H311.66666666666663 Q315.66666666666663,97.0 315.66666666666663,101.0 V230 Z" fill="#4b5567"/><text x="255.66666666666666" y="87.0" class="val">488.8</text><text x="255.66666666666666" y="252" class="who">llama.cpp CUDA</text><text x="191.66666666666666" y="280" class="depth">0 tokens of context · <tspan class="lead">+23.6%</tspan></text><path d="M391.0,230 V71.9 Q391.0,67.9 395.0,67.9 H507.0 Q511.0,67.9 511.0,71.9 V230 Z" fill="#1bb653" class="glow"/><text x="451.0" y="57.9" class="val win">596.1</text><text x="451.0" y="252" class="who">OmnisLens</text><path d="M519.0,230 V98.1 Q519.0,94.1 523.0,94.1 H635.0 Q639.0,94.1 639.0,98.1 V230 Z" fill="#4b5567"/><text x="579.0" y="84.1" class="val">499.5</text><text x="579.0" y="252" class="who">llama.cpp CUDA</text><text x="515.0" y="280" class="depth">512 tokens of context · <tspan class="lead">+19.3%</tspan></text><path d="M714.3333333333333,230 V74.6 Q714.3333333333333,70.6 718.3333333333333,70.6 H830.3333333333333 Q834.3333333333333,70.6 834.3333333333333,74.6 V230 Z" fill="#1bb653" class="glow"/><text x="774.3333333333333" y="60.6" class="val win">586.1</text><text x="774.3333333333333" y="252" class="who">OmnisLens</text><path d="M842.3333333333333,230 V100.8 Q842.3333333333333,96.8 846.3333333333333,96.8 H958.3333333333333 Q962.3333333333333,96.8 962.3333333333333,100.8 V230 Z" fill="#4b5567"/><text x="902.3333333333333" y="86.8" class="val">489.8</text><text x="902.3333333333333" y="252" class="who">llama.cpp CUDA</text><text x="838.3333333333333" y="280" class="depth">2,048 tokens of context · <tspan class="lead">+19.7%</tspan></text><line x1="30" x2="1000" y1="230" y2="230" class="axis"/></svg></div>
+</section>
+
+<section>
+<div class="kicker">The glass box is nearly free</div>
+<h2>Still faster with the <span class="k">visualiser streaming</span></h2>
+<p class="lead">Turn on the live view and every token's attention and per-layer predictions stream out to the browser. OmnisLens still beats llama.cpp CUDA at every depth, on both models.</p>
+<div class="three">
+ <div class="card"><div class="n">205.1</div><div class="l">tokens a second, 4B, glass box on</div><div class="d">vs 191.3 for llama.cpp CUDA with nothing to show you (+7.2%)</div></div>
+ <div class="card"><div class="n t">17-29%</div><div class="l">faster than llama.cpp's own Vulkan build</div><div class="d">same graphics API, both models, all depths (20 Dec run, b13533)</div></div>
+ <div class="card"><div class="n t">28-51×</div><div class="l">faster than transformers.js on WebGPU</div><div class="d">transformers.js runs q4f16 ONNX weights in Chrome, so this is a rough guide (19 Dec run)</div></div>
+</div>
+</section>
+
+<section>
+<div class="kicker">48 hours</div>
+<h2>From 27% behind to <span class="k">17% ahead</span></h2>
+<p class="lead">On 19 December OmnisLens decoded the 4B at 142.0 tokens a second against llama.cpp CUDA's 194.7. Four rounds of kernel work later it's at 224.3, up 58%. Every round is measured and written up, the ones that failed included.</p>
+<div class="panel"><h3>Qwen3.5 4B decode at depth 0, tokens a second</h3><div class="cap">the same benchmark, re-run after each round of work</div>
+<svg viewBox="0 0 1000 330" class="chart" role="img" aria-label="decode over four runs"><line x1="60" x2="830" y1="260.0" y2="260.0" class="grid"/><text x="50" y="265.0" class="tick">120</text><line x1="60" x2="830" y1="221.7" y2="221.7" class="grid"/><text x="50" y="226.7" class="tick">140</text><line x1="60" x2="830" y1="183.3" y2="183.3" class="grid"/><text x="50" y="188.3" class="tick">160</text><line x1="60" x2="830" y1="145.0" y2="145.0" class="grid"/><text x="50" y="150.0" class="tick">180</text><line x1="60" x2="830" y1="106.7" y2="106.7" class="grid"/><text x="50" y="111.7" class="tick">200</text><line x1="60" x2="830" y1="68.3" y2="68.3" class="grid"/><text x="50" y="73.3" class="tick">220</text><line x1="60" x2="830" y1="30.0" y2="30.0" class="grid"/><text x="50" y="35.0" class="tick">240</text><polyline points="60.0,116.8 316.7,125.9 573.3,124.1 830.0,123.4" fill="none" stroke="#4b5567" stroke-width="3" class="line"/><circle cx="60.0" cy="116.8" r="7" fill="#4b5567" stroke="#0a0c10" stroke-width="2"/><text x="76.0" y="123.8" style="text-anchor:start" class="val">194.7</text><circle cx="316.7" cy="125.9" r="7" fill="#4b5567" stroke="#0a0c10" stroke-width="2"/><text x="316.7" y="155.9" style="text-anchor:middle" class="val">190.0</text><circle cx="573.3" cy="124.1" r="7" fill="#4b5567" stroke="#0a0c10" stroke-width="2"/><text x="573.3" y="154.1" style="text-anchor:middle" class="val">190.9</text><circle cx="830.0" cy="123.4" r="7" fill="#4b5567" stroke="#0a0c10" stroke-width="2"/><text x="830.0" y="153.4" style="text-anchor:middle" class="val">191.3</text><polyline points="60.0,217.8 316.7,73.1 573.3,66.5 830.0,60.0" fill="none" stroke="#1bb653" stroke-width="3" class="line glowline"/><circle cx="60.0" cy="217.8" r="7" fill="#1bb653" stroke="#0a0c10" stroke-width="2"/><text x="76.0" y="224.8" style="text-anchor:start" class="val win">142.0</text><circle cx="316.7" cy="73.1" r="7" fill="#1bb653" stroke="#0a0c10" stroke-width="2"/><text x="316.7" y="57.1" style="text-anchor:middle" class="val win">217.5</text><circle cx="573.3" cy="66.5" r="7" fill="#1bb653" stroke="#0a0c10" stroke-width="2"/><text x="573.3" y="50.5" style="text-anchor:middle" class="val win">221.0</text><circle cx="830.0" cy="60.0" r="7" fill="#1bb653" stroke="#0a0c10" stroke-width="2"/><text x="830.0" y="44.0" style="text-anchor:middle" class="val win">224.3</text><text x="60.0" y="290" class="depth">19 Dec</text><text x="60.0" y="312" class="who">baseline</text><text x="316.7" y="290" class="depth">20 Dec am</text><text x="316.7" y="312" class="who">rounds 1-2</text><text x="573.3" y="290" class="depth">20 Dec pm</text><text x="573.3" y="312" class="who">round 3</text><text x="830.0" y="290" class="depth">21 Dec</text><text x="830.0" y="312" class="who">round 4</text><text x="846" y="65.0" class="end ours">OmnisLens</text><text x="846" y="128.4" class="end">llama.cpp CUDA</text></svg></div>
+</section>
+
+<section>
+<div class="kicker">What you get</div>
+<h2>Nothing else gives you <span class="k">all of this</span></h2>
+<div class="panel" style="padding-bottom:8px"><table class="cmp">
+<thead><tr><th></th><th class="us">OmnisLens</th><th>llama.cpp</th><th>Ollama</th><th>LM Studio</th><th>transformers.js</th></tr></thead>
+<tbody><tr><th>Live view of attention, every layer's guess and the model's memory as it writes</th><td><span class="yes">✓</span></td><td><span class="no">✗</span></td><td><span class="no">✗</span></td><td><span class="no">✗</span></td><td><span class="no">✗</span></td></tr><tr><th>Steering sliders you drag while it generates</th><td><span class="yes">✓</span></td><td>set at launch*</td><td><span class="no">✗</span></td><td><span class="no">✗</span></td><td><span class="no">✗</span></td></tr><tr><th>Reads the GGUF files you already have in Ollama and LM Studio</th><td><span class="yes">✓</span></td><td>any GGUF path</td><td>its own store</td><td>its own store</td><td><span class="no">✗</span></td></tr><tr><th>OpenAI-compatible server, streaming</th><td><span class="yes">✓</span></td><td><span class="yes">✓</span></td><td><span class="yes">✓</span></td><td><span class="yes">✓</span></td><td><span class="no">✗</span></td></tr><tr><th>The same engine runs natively and in the browser (WebGPU)</th><td><span class="yes">✓</span></td><td><span class="no">✗</span></td><td><span class="no">✗</span></td><td><span class="no">✗</span></td><td><span class="yes">✓</span></td></tr><tr><th>NVIDIA, AMD, Intel and Apple from one binary, no CUDA install</th><td><span class="yes">✓</span></td><td>per-backend builds</td><td><span class="yes">✓</span></td><td><span class="yes">✓</span></td><td><span class="yes">✓</span></td></tr><tr><th>Open source</th><td>MIT</td><td>MIT</td><td>MIT</td><td>closed app</td><td>Apache-2.0</td></tr></tbody></table>
+<div class="cap" style="margin-top:10px">* llama.cpp takes control vectors as a launch flag. To our knowledge, December 2026, from each project's own documentation.</div></div>
+<div class="glass">
+ <div class="card"><h4>Attention</h4><p>Beams from each new token to the earlier ones every head looked at, drawn live in 3D.</p></div>
+ <div class="card"><h4>Logit lens</h4><p>What the model would say if it stopped at each layer. Watch the answer form on the way up.</p></div>
+ <div class="card"><h4>Memory</h4><p>Qwen3.5's Gated DeltaNet layers keep a running state instead of a cache. You can see it change.</p></div>
+ <div class="card"><h4>Steering</h4><p>Drag a slider and push the model's residual stream in a direction while it writes.</p></div>
+</div>
+</section>
+
+<section>
+<div class="kicker">The small print, in big print</div>
+<h2>How we measured it, and <span class="k">where we lose</span></h2>
+<div class="honest">
+<div class="panel"><ul>
+ <li><b>Machine:</b> NVIDIA GeForce RTX 3080 Ti 12 GB, driver 610.47, Intel i9-11900K, Windows 10</li>
+ <li><b>Same file:</b> both engines read one GGUF, checked by sha256</li>
+ <li><b>Same work:</b> 512-token prompt, 128 tokens generated, greedy, at 0, 512 and 2048 tokens of context</li>
+ <li><b>No cherry-picking:</b> 3 warm-ups, 10 timed runs, mean ± sd, nothing removed</li>
+ <li><b>Their build, their way:</b> llama.cpp's official release, sha256-checked, <code>llama-bench -ngl 99 -fa 1</code></li>
+</ul></div>
+<div class="panel"><ul>
+ <li><b>Prompt processing:</b> llama.cpp CUDA reads prompts 4 to 8 times faster. We make no prefill claim.</li>
+ <li><b>Apple M2:</b> 3 to 5% behind llama.cpp's Metal build on the 0.8B. Closing.</li>
+ <li><b>Intel UHD 750:</b> behind llama.cpp's Vulkan and SYCL builds on integrated graphics.</li>
+ <li><b>AMD:</b> should run through Vulkan, not benchmarked yet.</li>
+ <li><b>Every number</b> on this page comes from a published results file you can check.</li>
+</ul></div>
+</div>
+<div class="cmd">oil bench qwen3.5:0.8b qwen3.5:4b --against llamacpp:cuda --runs 10</div>
+<p class="lead" style="margin-top:10px;font-size:17px;color:var(--muted)">Run it on your own GPU. The harness downloads llama.cpp's release itself, so you're testing their build, not ours.</p>
+</section>
+
+<div class="foot">
+ <div><div class="repo">github.com/<span>Fortitude-Group/OmnisLens</span></div>
+ <small>One command, <code>oil</code>. Windows, macOS and Linux. MIT licensed. Raw results: results/launch-gate/2026-12-21-3080ti-r4b-b13533-*.json</small></div>
+ <div style="text-align:right"><div class="brand" style="justify-content:flex-end"><img src="../../../web/visualiser/public/fortitude-logo.png" alt="">Fortitude Omnis Group</div>
+ <small>fortitude-omnis.group</small></div>
+</div>
+
+</div></body></html>

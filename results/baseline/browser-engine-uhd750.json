@@ -1,0 +1,57 @@
+{
+  "task": "T013 browser baseline (a), UHD 750",
+  "date": "2026-12-18",
+  "chrome": "159.0.8154.60",
+  "gpu_preference": "low",
+  "adapter": {
+    "vendor": "intel",
+    "architecture": "gen-12lp"
+  },
+  "note": "PARTIAL, PROVISIONAL (machine under load). 2 of 10 races completed; race 3 hung for 15 minutes and was abandoned. First attempt crashed the page during warm-up (results/raw/browser-uhd750-attempt1.log, not committed). Reconstructed from the console log by hand because the script then threw away completed races (fixed since).",
+  "published": {
+    "ours_tps": 11.6,
+    "transformers_js_tps": 20.3
+  },
+  "warmup": {
+    "ours_tps": 1,
+    "ours_ttft_ms": 3563,
+    "tjs_tps": 2.9,
+    "tjs_ttft_ms": 4942,
+    "ours_tokens": 200,
+    "verdict": "ours reaches the first token 1.4\u00d7 sooner \u00b7 transformers.js streams 2.87\u00d7 faster \u00b7 outputs diverge immediately"
+  },
+  "runs": [
+    {
+      "ours_tps": 0.9,
+      "ours_ttft_ms": 3213,
+      "tjs_tps": 2.6,
+      "tjs_ttft_ms": 1494,
+      "ours_tokens": 200,
+      "verdict": "transformers.js reaches the first token 2.2\u00d7 sooner \u00b7 transformers.js streams 2.92\u00d7 faster \u00b7 outputs diverge immediately"
+    },
+    {
+      "ours_tps": 0.9,
+      "ours_ttft_ms": 3247,
+      "tjs_tps": 2.6,
+      "tjs_ttft_ms": 1431,
+      "ours_tokens": 200,
+      "verdict": "transformers.js reaches the first token 2.3\u00d7 sooner \u00b7 transformers.js streams 2.91\u00d7 faster \u00b7 outputs diverge immediately"
+    }
+  ],
+  "summary": {
+    "ours_tps": {
+      "n": 2,
+      "mean": 0.9,
+      "sd": 0.0,
+      "min": 0.9,
+      "max": 0.9
+    },
+    "tjs_tps": {
+      "n": 2,
+      "mean": 2.6,
+      "sd": 0.0,
+      "min": 2.6,
+      "max": 2.6
+    }
+  }
+}

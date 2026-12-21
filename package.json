@@ -1,0 +1,45 @@
+{
+  "name": "fowgpu",
+  "version": "0.1.0",
+  "description": "Hand-written WebGPU inference engine running Qwen2.5-0.5B-Instruct entirely in the browser.",
+  "type": "module",
+  "license": "MIT",
+  "packageManager": "pnpm@9.15.4",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "typecheck": "tsc --noEmit",
+    "lint": "eslint .",
+    "format": "prettier --write .",
+    "format:check": "prettier --check .",
+    "test": "vitest run",
+    "test:unit": "vitest run tests/unit",
+    "test:integration": "vitest run tests/integration",
+    "test:e2e": "vitest run tests/e2e",
+    "test:gpu": "vitest run --config vitest.gpu.config.ts",
+    "dev:visualiser": "vite --config web/visualiser/vite.config.ts",
+    "build:visualiser": "vite build --config web/visualiser/vite.config.ts",
+    "test:visualiser": "vitest run --config web/visualiser/vitest.config.ts"
+  },
+  "dependencies": {
+    "@huggingface/transformers": "4.2.0",
+    "three": "^0.185.1"
+  },
+  "devDependencies": {
+    "@eslint/js": "^9.17.0",
+    "@types/three": "^0.185.4",
+    "@vitest/browser": "2.1.9",
+    "@webgpu/types": "^0.1.52",
+    "eslint": "^9.17.0",
+    "globals": "^17.11.0",
+    "playwright": "^1.62.1",
+    "prettier": "^3.4.2",
+    "typescript": "^5.7.0",
+    "typescript-eslint": "^8.19.0",
+    "vite": "^6.0.0",
+    "vitest": "^2.1.0"
+  }
+}

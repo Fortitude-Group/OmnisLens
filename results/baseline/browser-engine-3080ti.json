@@ -1,0 +1,150 @@
+{
+  "task": "T013 browser baseline (a)",
+  "date": "2026-12-17T23:19:41.577Z",
+  "chrome": "159.0.8154.60",
+  "chrome_args": [
+    "--enable-unsafe-webgpu",
+    "--enable-features=WebGPUDeveloperFeatures",
+    "--force_high_performance_gpu",
+    "--use-webgpu-power-preference=high-performance"
+  ],
+  "gpu_preference": "high",
+  "adapter": {
+    "vendor": "nvidia",
+    "architecture": "ampere",
+    "device": "",
+    "description": ""
+  },
+  "caps_panel": "WebGPU ready\nnvidia ampere\nsubgroups: yes \u00c2\u00b7 f16: yes\nmatmul: regblock32",
+  "prompt": "Explain how a transformer language model works, step by step.",
+  "max_new_tokens": 200,
+  "published": {
+    "ours_tps": 11.6,
+    "transformers_js_tps": 20.3
+  },
+  "warmup": {
+    "ours_tps": 5.4,
+    "ours_ttft_ms": 535,
+    "tjs_tps": 3.6,
+    "tjs_ttft_ms": 5054,
+    "ours_tokens": 200,
+    "verdict": "ours reaches the first token 9.4\u00c3\u2014 sooner \u00c2\u00b7 ours streams 1.51\u00c3\u2014 faster \u00c2\u00b7 outputs diverge immediately"
+  },
+  "runs": [
+    {
+      "ours_tps": 6.5,
+      "ours_ttft_ms": 322,
+      "tjs_tps": 4.1,
+      "tjs_ttft_ms": 723,
+      "ours_tokens": 200,
+      "verdict": "ours reaches the first token 2.2\u00c3\u2014 sooner \u00c2\u00b7 ours streams 1.57\u00c3\u2014 faster \u00c2\u00b7 outputs diverge immediately"
+    },
+    {
+      "ours_tps": 7.1,
+      "ours_ttft_ms": 365,
+      "tjs_tps": 3.8,
+      "tjs_ttft_ms": 789,
+      "ours_tokens": 200,
+      "verdict": "ours reaches the first token 2.2\u00c3\u2014 sooner \u00c2\u00b7 ours streams 1.87\u00c3\u2014 faster \u00c2\u00b7 outputs diverge immediately"
+    },
+    {
+      "ours_tps": 7.2,
+      "ours_ttft_ms": 623,
+      "tjs_tps": 3.7,
+      "tjs_ttft_ms": 992,
+      "ours_tokens": 200,
+      "verdict": "ours reaches the first token 1.6\u00c3\u2014 sooner \u00c2\u00b7 ours streams 1.97\u00c3\u2014 faster \u00c2\u00b7 outputs diverge immediately"
+    },
+    {
+      "ours_tps": 7.6,
+      "ours_ttft_ms": 580,
+      "tjs_tps": 3.5,
+      "tjs_ttft_ms": 710,
+      "ours_tokens": 200,
+      "verdict": "ours reaches the first token 1.2\u00c3\u2014 sooner \u00c2\u00b7 ours streams 2.16\u00c3\u2014 faster \u00c2\u00b7 outputs diverge immediately"
+    },
+    {
+      "ours_tps": 6.6,
+      "ours_ttft_ms": 589,
+      "tjs_tps": 3,
+      "tjs_ttft_ms": 1080,
+      "ours_tokens": 200,
+      "verdict": "ours reaches the first token 1.8\u00c3\u2014 sooner \u00c2\u00b7 ours streams 2.18\u00c3\u2014 faster \u00c2\u00b7 outputs diverge immediately"
+    },
+    {
+      "ours_tps": 6.6,
+      "ours_ttft_ms": 537,
+      "tjs_tps": 2.4,
+      "tjs_ttft_ms": 1248,
+      "ours_tokens": 200,
+      "verdict": "ours reaches the first token 2.3\u00c3\u2014 sooner \u00c2\u00b7 ours streams 2.70\u00c3\u2014 faster \u00c2\u00b7 outputs diverge immediately"
+    },
+    {
+      "ours_tps": 6.6,
+      "ours_ttft_ms": 578,
+      "tjs_tps": 2.8,
+      "tjs_ttft_ms": 1319,
+      "ours_tokens": 200,
+      "verdict": "ours reaches the first token 2.3\u00c3\u2014 sooner \u00c2\u00b7 ours streams 2.40\u00c3\u2014 faster \u00c2\u00b7 outputs diverge immediately"
+    },
+    {
+      "ours_tps": 5.8,
+      "ours_ttft_ms": 399,
+      "tjs_tps": 2.5,
+      "tjs_ttft_ms": 1157,
+      "ours_tokens": 200,
+      "verdict": "ours reaches the first token 2.9\u00c3\u2014 sooner \u00c2\u00b7 ours streams 2.30\u00c3\u2014 faster \u00c2\u00b7 outputs diverge immediately"
+    },
+    {
+      "ours_tps": 6,
+      "ours_ttft_ms": 591,
+      "tjs_tps": 2.9,
+      "tjs_ttft_ms": 940,
+      "ours_tokens": 200,
+      "verdict": "ours reaches the first token 1.6\u00c3\u2014 sooner \u00c2\u00b7 ours streams 2.07\u00c3\u2014 faster \u00c2\u00b7 outputs diverge immediately"
+    },
+    {
+      "ours_tps": 5.9,
+      "ours_ttft_ms": 386,
+      "tjs_tps": 2.9,
+      "tjs_ttft_ms": 1115,
+      "ours_tokens": 200,
+      "verdict": "ours reaches the first token 2.9\u00c3\u2014 sooner \u00c2\u00b7 ours streams 2.06\u00c3\u2014 faster \u00c2\u00b7 outputs diverge immediately"
+    }
+  ],
+  "summary": {
+    "ours_tps": {
+      "n": 10,
+      "mean": 6.590000000000001,
+      "sd": 0.5877452206904318,
+      "median": 6.6,
+      "min": 5.8,
+      "max": 7.6
+    },
+    "tjs_tps": {
+      "n": 10,
+      "mean": 3.1599999999999997,
+      "sd": 0.5777350411544878,
+      "median": 3,
+      "min": 2.4,
+      "max": 4.1
+    },
+    "ours_ttft_ms": {
+      "n": 10,
+      "mean": 497,
+      "sd": 114.60075625114057,
+      "median": 578,
+      "min": 322,
+      "max": 623
+    },
+    "tjs_ttft_ms": {
+      "n": 10,
+      "mean": 1007.3,
+      "sd": 214.99873384640097,
+      "median": 1080,
+      "min": 710,
+      "max": 1319
+    }
+  },
+  "note": "PROVISIONAL: measured under load (other GPU tests, 100% CPU, llama-bench running on the iGPU part of the time). Published figures 11.6 vs 20.3 tok/s are not reproduced: here ours is faster than transformers.js (6.6 vs 3.2 mean)."
+}

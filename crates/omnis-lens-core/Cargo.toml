@@ -1,0 +1,42 @@
+[package]
+name = "omnis-lens-core"
+description = "OmnisLens engine core: GGUF loading, WGSL kernels on wgpu, Qwen3.5 hybrid models, internals tracing."
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+authors.workspace = true
+repository.workspace = true
+
+[features]
+default = []
+# CPU f32 reference forward pass, used by tests and parity tooling only.
+reference = []
+wasm = ["dep:wasm-bindgen"]
+
+[dependencies]
+wgpu.workspace = true
+bytemuck.workspace = true
+half.workspace = true
+fancy-regex.workspace = true
+unicode-normalization.workspace = true
+minijinja.workspace = true
+safetensors.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+thiserror.workspace = true
+tracing.workspace = true
+futures.workspace = true
+sha2.workspace = true
+wasm-bindgen = { workspace = true, optional = true }
+
+[target.'cfg(not(target_arch = "wasm32"))'.dependencies]
+memmap2.workspace = true
+pollster.workspace = true
+
+[dev-dependencies]
+tempfile.workspace = true
+serde_json.workspace = true
+
+[lints]
+workspace = true

@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>OmnisLens benchmark: qwen3.5-0.8b.gguf on Apple M2</title><style>body{font:15px/1.5 system-ui,sans-serif;max-width:70rem;margin:2rem auto;padding:0 1rem;color:#1b1b1b}table{border-collapse:collapse;width:100%;margin:.5rem 0 1.5rem}th,td{border:1px solid #ccc;padding:.35rem .6rem;text-align:left;vertical-align:top}th{background:#f3f3f3}td.best{font-weight:700;background:#eef7ee}td.missing{color:#8a1f11;background:#fdf1ef}dt{font-weight:700}dd{margin:0 0 .4rem 0;word-break:break-word}code{background:#f3f3f3;padding:0 .2rem}</style></head><body>
+<h1>OmnisLens benchmark: qwen3.5-0.8b.gguf on Apple M2</h1>
+<ul class="claims"><li>On Apple M2, at depth 0, omnis-lens 0.1.0 (metal), trace off (qwen3.5-0.8b.gguf) decoded 3.1% slower than llama.cpp b13435 (metal) [-ngl 99 -fa 1 -dev MTL0] (ttft_ms derived from the prefill speed; load_ms not reported by llama-bench) (79.82 ± 0.09 vs 82.39 ± 0.12 tok/s, n=10 and n=10).</li><li>On Apple M2, at depth 512, omnis-lens 0.1.0 (metal), trace off (qwen3.5-0.8b.gguf) decoded 4.9% slower than llama.cpp b13435 (metal) [-ngl 99 -fa 1 -dev MTL0] (ttft_ms derived from the prefill speed; load_ms not reported by llama-bench) (78.94 ± 0.08 vs 83.04 ± 0.21 tok/s, n=10 and n=10).</li><li>On Apple M2, at depth 2048, omnis-lens 0.1.0 (metal), trace off (qwen3.5-0.8b.gguf) decoded 5.5% slower than llama.cpp b13435 (metal) [-ngl 99 -fa 1 -dev MTL0] (ttft_ms derived from the prefill speed; load_ms not reported by llama-bench) (76.97 ± 0.10 vs 81.42 ± 0.15 tok/s, n=10 and n=10).</li><li>On Apple M2, at depth 0, omnis-lens 0.1.0 (metal), trace off (qwen3.5-0.8b.gguf) prefilled 55.8% slower than llama.cpp b13435 (metal) [-ngl 99 -fa 1 -dev MTL0] (ttft_ms derived from the prefill speed; load_ms not reported by llama-bench) (850.2 ± 0.9 vs 1925.5 ± 1.3 tok/s, n=10 and n=10).</li><li>On Apple M2, at depth 512, omnis-lens 0.1.0 (metal), trace off (qwen3.5-0.8b.gguf) prefilled 56.7% slower than llama.cpp b13435 (metal) [-ngl 99 -fa 1 -dev MTL0] (ttft_ms derived from the prefill speed; load_ms not reported by llama-bench) (819.7 ± 0.6 vs 1894.3 ± 2.7 tok/s, n=10 and n=10).</li><li>On Apple M2, at depth 2048, omnis-lens 0.1.0 (metal), trace off (qwen3.5-0.8b.gguf) prefilled 59.2% slower than llama.cpp b13435 (metal) [-ngl 99 -fa 1 -dev MTL0] (ttft_ms derived from the prefill speed; load_ms not reported by llama-bench) (723.9 ± 0.7 vs 1773.0 ± 2.8 tok/s, n=10 and n=10).</li></ul>
+<h2>Machine, model and protocol</h2>
+<dl><dt>Run</dt><dd>oil-bench-1797764052</dd><dt>Command line</dt><dd><code>./target/release/oil bench /Users/rob/models/qwen3.5-0.8b.gguf --against llamacpp:metal --llamacpp-build b13435 --runs 10 --out results/launch-gate/2026-12-20-m2-b13435.json</code></dd><dt>Raw data</dt><dd><a href="2026-12-20-m2-b13435.json">2026-12-20-m2-b13435.json</a></dd><dt>GPU</dt><dd>Apple M2 (8192 MB VRAM)</dd><dt>Driver / API</dt><dd>built into macOS / Metal</dd><dt>OS</dt><dd>macOS 15.6</dd><dt>CPU / RAM</dt><dd>Apple M2 / 8 GB</dd><dt>Power / clocks</dt><dd>AC Power / not queried (not exposed without root)</dd><dt>Model</dt><dd>qwen3.5-0.8b.gguf (811843520 bytes, sha256 889ea3b9143cdc32146c7d530ce5f3d452ec18069086f6f4167ce9ae72a9691f, arch qwen35)</dd><dt>Protocol</dt><dd>3 warm-up and 10 measured runs per cell, prompt 512 tokens, generate 128, depths [0, 512, 2048], greedy, interleaved true, speculative off (all engines), tokenisation excluded (all engines), timeout 1200 s</dd><dt>Outlier policy</dt><dd>none removed: every successful run is kept and counted; mean and sd (n-1) are over all of them; timed-out and failed runs are listed under failures</dd></dl>
+<h2>load_ms</h2>
+<p><em>load time (ms): how long the model takes to load before the first prompt; lower is better</em></p>
+<table><thead><tr><th>Engine</th><th>depth 0</th><th>depth 512</th><th>depth 2048</th></tr></thead><tbody>
+<tr><th>omnis-lens 0.1.0 (metal), trace off</th><td class="best">781.8 ± 0.0 (n=10)</td><td class="best">781.8 ± 0.0 (n=10)</td><td class="best">781.8 ± 0.0 (n=10)</td></tr>
+<tr><th>llama.cpp b13435 (metal) [-ngl 99 -fa 1 -dev MTL0] (ttft_ms derived from the prefill speed; load_ms not reported by llama-bench)</th><td class="missing">not reported by this engine</td><td class="missing">not reported by this engine</td><td class="missing">not reported by this engine</td></tr>
+</tbody></table>
+<h2>ttft_ms</h2>
+<p><em>time to first token (ms): how long you wait after sending a prompt before text starts; lower is better</em></p>
+<table><thead><tr><th>Engine</th><th>depth 0</th><th>depth 512</th><th>depth 2048</th></tr></thead><tbody>
+<tr><th>omnis-lens 0.1.0 (metal), trace off</th><td>602.2 ± 0.6 (n=10)</td><td>624.6 ± 0.5 (n=10)</td><td>707.3 ± 0.7 (n=10)</td></tr>
+<tr><th>llama.cpp b13435 (metal) [-ngl 99 -fa 1 -dev MTL0] (ttft_ms derived from the prefill speed; load_ms not reported by llama-bench)</th><td class="best">265.9 ± 0.2 (n=10)</td><td class="best">270.3 ± 0.4 (n=10)</td><td class="best">288.8 ± 0.5 (n=10)</td></tr>
+</tbody></table>
+<h2>prefill_tok_s</h2>
+<p><em>prefill (tok/s): how fast the prompt is read in; higher is better</em></p>
+<table><thead><tr><th>Engine</th><th>depth 0</th><th>depth 512</th><th>depth 2048</th></tr></thead><tbody>
+<tr><th>omnis-lens 0.1.0 (metal), trace off</th><td>850.2 ± 0.9 (n=10)</td><td>819.7 ± 0.6 (n=10)</td><td>723.9 ± 0.7 (n=10)</td></tr>
+<tr><th>llama.cpp b13435 (metal) [-ngl 99 -fa 1 -dev MTL0] (ttft_ms derived from the prefill speed; load_ms not reported by llama-bench)</th><td class="best">1925.5 ± 1.3 (n=10)</td><td class="best">1894.3 ± 2.7 (n=10)</td><td class="best">1773.0 ± 2.8 (n=10)</td></tr>
+</tbody></table>
+<h2>decode_tok_s</h2>
+<p><em>decode (tok/s): how fast text appears once it starts; higher is better</em></p>
+<table><thead><tr><th>Engine</th><th>depth 0</th><th>depth 512</th><th>depth 2048</th></tr></thead><tbody>
+<tr><th>omnis-lens 0.1.0 (metal), trace off</th><td>79.82 ± 0.09 (n=10)</td><td>78.94 ± 0.08 (n=10)</td><td>76.97 ± 0.10 (n=10)</td></tr>
+<tr><th>llama.cpp b13435 (metal) [-ngl 99 -fa 1 -dev MTL0] (ttft_ms derived from the prefill speed; load_ms not reported by llama-bench)</th><td class="best">82.39 ± 0.12 (n=10)</td><td class="best">83.04 ± 0.21 (n=10)</td><td class="best">81.42 ± 0.15 (n=10)</td></tr>
+</tbody></table>
+<h2>Notes</h2>
+<ul><li>Each cell is mean ± sd (n = number of runs kept). A bold cell is the best in its column; the other engines' cells are shown whether or not they win.</li></ul>
+</body></html>
